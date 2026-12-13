@@ -8,6 +8,21 @@
 #include "test.hpp"
 #include "numkong/spatial.hpp"
 
+/** @brief Squares overflowing the accumulator must surface as +inf, not NaN or 0; see issue #384. */
+template <typename scalar_type_, typename result_type_, typename kernel_type_>
+void expect_overflow_to_infinity(kernel_type_ kernel, error_stats_t &stats) {
+    if constexpr (std::is_same_v<scalar_type_, f64_t> || std::is_same_v<scalar_type_, bf16_t>) {
+        double const huge = std::is_same_v<scalar_type_, f64_t> ? 1e154 : 1e19;
+        std::size_t const n = 67; // spans a full SIMD body plus a tail on every backend
+        std::vector<typename scalar_type_::raw_t> huge_values(n, scalar_type_(huge).raw_);
+        std::vector<typename scalar_type_::raw_t> zeros(n, scalar_type_(0.0).raw_);
+        result_type_ result;
+        kernel(huge_values.data(), zeros.data(), n, &result.raw_);
+        double const distance = static_cast<double>(result);
+        stats.expect(std::isinf(distance) && distance > 0, "overflowing squares must yield +inf");
+    }
+}
+
 /**
  *  @brief Unified squared Euclidean distance test for float types.
  *  Works with f32_t, f64_t, f16_t, bf16_t wrapper types.
@@ -25,6 +40,7 @@ error_stats_t test_sqeuclidean(typename scalar_type_::sqeuclidean_kernel_t kerne
     std::size_t const n = nk::divide_round_up(global_config.dense_dimensions, dims_per_value) * dims_per_value;
     auto a = make_vector<scalar_t>(n), b = make_vector<scalar_t>(n);
 
+    expect_overflow_to_infinity<scalar_t, result_t>(kernel, stats);
     for (auto start = test_start_time(); within_time_budget(start);) {
         fill_random(generator, a);
         fill_random(generator, b);
@@ -89,6 +105,7 @@ error_stats_t test_euclidean(typename scalar_type_::euclidean_kernel_t kernel) {
     std::size_t const n = nk::divide_round_up(global_config.dense_dimensions, dims_per_value) * dims_per_value;
     auto a = make_vector<scalar_t>(n), b = make_vector<scalar_t>(n);
 
+    expect_overflow_to_infinity<scalar_t, result_t>(kernel, stats);
     for (auto start = test_start_time(); within_time_budget(start);) {
         fill_random(generator, a);
         fill_random(generator, b);
@@ -104,7 +121,49 @@ error_stats_t test_euclidean(typename scalar_type_::euclidean_kernel_t kernel) {
     return stats;
 }
 
+/**
+ *  @brief Verify NaN inputs propagate through angular and streaming distances instead of clamping to 0.
+ *  @see https://github.com/ashvardanian/NumKong/issues/384
+ */
+void test_nan_propagation() {
+    // Angular: a NaN input must yield NaN, never 0
+    double ang_dist_f64 = 0.0;
+    double nan_vec_a[4] = {std::numeric_limits<double>::quiet_NaN(), 1.0, 2.0, 3.0};
+    double nan_vec_b[4] = {1.0, 2.0, 3.0, 4.0};
+    nk_angular_f64_serial(nan_vec_a, nan_vec_b, 4, &ang_dist_f64);
+    if (!std::isnan(ang_dist_f64)) {
+        std::fprintf(stderr, "test_nan_propagation failed: expected NaN for angular_f64 with NaN inputs\n");
+        std::abort();
+    }
+
+    nk_f32_t nan_vec_f32_a[4] = {std::numeric_limits<float>::quiet_NaN(), 1.0f, 2.0f, 3.0f};
+    nk_f32_t nan_vec_f32_b[4] = {1.0f, 2.0f, 3.0f, 4.0f};
+    nk_f64_t ang_dist_f32 = 0.0;
+    nk_angular_f32_serial(nan_vec_f32_a, nan_vec_f32_b, 4, &ang_dist_f32);
+    if (!std::isnan(ang_dist_f32)) {
+        std::fprintf(stderr, "test_nan_propagation failed: expected NaN for angular_f32 with NaN inputs\n");
+        std::abort();
+    }
+
+    // Streaming Euclidean and angular from_dot: NaN must yield NaN, never 0
+    nk_b128_vec_t dots_f32, targets_f32, result_f32;
+    dots_f32.f32s[0] = std::numeric_limits<float>::quiet_NaN();
+    targets_f32.f32s[0] = 1.0f;
+    nk_euclidean_through_f32_from_dot_serial_(&dots_f32, 1.0f, &targets_f32, &result_f32);
+    if (!std::isnan(result_f32.f32s[0])) {
+        std::fprintf(stderr, "test_nan_propagation failed: expected NaN for euclidean_from_dot with NaN\n");
+        std::abort();
+    }
+
+    nk_angular_through_f32_from_dot_serial_(&dots_f32, 1.0f, &targets_f32, &result_f32);
+    if (!std::isnan(result_f32.f32s[0])) {
+        std::fprintf(stderr, "test_nan_propagation failed: expected NaN for angular_from_dot with NaN\n");
+        std::abort();
+    }
+}
+
 void test_spatial() {
+    test_nan_propagation();
     error_stats_section_t check;
 
     check.section("Spatial Distances Serial", nk_cap_serial_k);

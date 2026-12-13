@@ -113,9 +113,10 @@
 #define NK_INTERNAL inline static
 #endif // defined(__GNUC__) || defined(__clang__)
 
+#ifndef NK_DYNAMIC
 #if NK_DYNAMIC_DISPATCH
 #if defined(_WIN32) || defined(__CYGWIN__)
-#define NK_DYNAMIC __declspec(dllexport)
+#define NK_DYNAMIC __declspec(dllimport)
 #elif defined(__GNUC__) || defined(__clang__)
 #define NK_DYNAMIC __attribute__((visibility("default")))
 #else
@@ -124,6 +125,7 @@
 #else
 #define NK_DYNAMIC NK_PUBLIC
 #endif // NK_DYNAMIC_DISPATCH
+#endif // !defined(NK_DYNAMIC)
 
 // Vector union types use type punning by design (write as f16, read as f32, etc.).
 // Without this, GCC at -O2 assumes strict aliasing and may optimize away valid accesses.
@@ -585,7 +587,8 @@
 #endif // !defined(NK_TARGET_SAPPHIRE) || ...
 
 #if !defined(NK_TARGET_SAPPHIREAMX) || (NK_TARGET_SAPPHIREAMX && !NK_TARGET_X8664_)
-#if (defined(__AMX_TILE__) && defined(__AMX_BF16__) && defined(__AMX_INT8__)) || (defined(_MSC_VER) && _MSC_VER >= 1944)
+#if (defined(__AMX_TILE__) && defined(__AMX_BF16__) && defined(__AMX_INT8__) && defined(__AVX512FP16__)) || \
+    (defined(_MSC_VER) && _MSC_VER >= 1944)
 #define NK_TARGET_SAPPHIREAMX 1
 #else
 #undef NK_TARGET_SAPPHIREAMX
@@ -603,7 +606,7 @@
 #endif // !defined(NK_TARGET_GRANITEAMX) || ...
 
 #if !defined(NK_TARGET_TURIN) || (NK_TARGET_TURIN && !NK_TARGET_X8664_)
-#if defined(__AVX512VP2INTERSECT__) || (defined(_MSC_VER) && _MSC_VER >= 1944)
+#if (defined(__AVX512VP2INTERSECT__) && defined(__AVX512BF16__)) || (defined(_MSC_VER) && _MSC_VER >= 1944)
 #define NK_TARGET_TURIN 1
 #else
 #undef NK_TARGET_TURIN
@@ -1553,6 +1556,18 @@ NK_INTERNAL nk_u64_t nk_u64_abs_(nk_u64_t x) { return x; }
 NK_INTERNAL nk_i64_t nk_i32_abs_(nk_i32_t x) { return x < 0 ? -x : x; }
 NK_INTERNAL nk_u32_t nk_u32_abs_(nk_u32_t x) { return x; }
 
+/** @brief Adds the compensation to the sum, returning the bare sum when overflow turned the compensation NaN. */
+NK_INTERNAL nk_f32_t nk_f32_compensated_sum_(nk_f32_t sum, nk_f32_t compensation) NK_STREAMING_COMPATIBLE_ {
+    nk_f32_t total = sum + compensation;
+    return total == total ? total : sum;
+}
+
+/** @brief Adds the compensation to the sum, returning the bare sum when overflow turned the compensation NaN. */
+NK_INTERNAL nk_f64_t nk_f64_compensated_sum_(nk_f64_t sum, nk_f64_t compensation) NK_STREAMING_COMPATIBLE_ {
+    nk_f64_t total = sum + compensation;
+    return total == total ? total : sum;
+}
+
 /** @brief Extract low (bits 0-3) unsigned nibble from packed u4x2 byte. */
 NK_INTERNAL nk_u8_t nk_u4x2_low_(nk_u4x2_t byte_val) { return byte_val & 0x0F; }
 /** @brief Extract high (bits 4-7) unsigned nibble from packed u4x2 byte. */
@@ -1616,42 +1631,36 @@ NK_INTERNAL int nk_bf16_is_nan_(nk_bf16_t x) {
     return (x_fui.u & 0x7FFF) > 0x7F80;
 }
 
-/*  Safe SVE vector-length queries usable from non-streaming context.
- *  On Apple M4 (and other SME-only-SVE cores), SVE instructions like CNTW/CNTH/CNTB
- *  trap with SIGILL outside streaming mode. These helpers bracket the query with
- *  SMSTART SM / SMSTOP SM so the calling function's ABI is unchanged.
- *  Inside `__arm_locally_streaming` functions the plain `svcntXX()` intrinsics are fine.
- */
 #if NK_TARGET_ARM64_ && NK_TARGET_SME
-/** @brief Streaming SVL byte-element count (SVL/8) via SMSTART SM bracket. */
+/** @brief Streaming vector length in bytes, without changing streaming mode. */
 NK_INTERNAL nk_size_t nk_sme_cntb_(void) {
     nk_u64_t r;
-    __asm__ __volatile__("smstart sm\n\t" "cntb %0\n\t" "smstop sm" : "=r"(r));
+    __asm__ __volatile__("rdsvl %0, #1" : "=r"(r));
     return (nk_size_t)r;
 }
-/** @brief Streaming SVL half-element count (SVL/16) via SMSTART SM bracket. */
-NK_INTERNAL nk_size_t nk_sme_cnth_(void) {
-    nk_u64_t r;
-    __asm__ __volatile__("smstart sm\n\t" "cnth %0\n\t" "smstop sm" : "=r"(r));
-    return (nk_size_t)r;
-}
-/** @brief Streaming SVL word-element count (SVL/32) via SMSTART SM bracket. */
-NK_INTERNAL nk_size_t nk_sme_cntw_(void) {
-    nk_u64_t r;
-    __asm__ __volatile__("smstart sm\n\t" "cntw %0\n\t" "smstop sm" : "=r"(r));
-    return (nk_size_t)r;
-}
-/** @brief Streaming SVL double-element count (SVL/64) via SMSTART SM bracket. */
-NK_INTERNAL nk_size_t nk_sme_cntd_(void) {
-    nk_u64_t r;
-    __asm__ __volatile__("smstart sm\n\t" "cntd %0\n\t" "smstop sm" : "=r"(r));
-    return (nk_size_t)r;
-}
+/** @brief Streaming vector length in halfwords. */
+NK_INTERNAL nk_size_t nk_sme_cnth_(void) { return nk_sme_cntb_() / 2; }
+/** @brief Streaming vector length in words. */
+NK_INTERNAL nk_size_t nk_sme_cntw_(void) { return nk_sme_cntb_() / 4; }
+/** @brief Streaming vector length in doublewords. */
+NK_INTERNAL nk_size_t nk_sme_cntd_(void) { return nk_sme_cntb_() / 8; }
 
 /** @brief Enter streaming SVE mode (PSTATE.SM = 1). Caller is responsible for smstop. */
-NK_INTERNAL void nk_sme_start_streaming_(void) { __asm__ __volatile__("smstart sm" ::: "memory"); }
+NK_INTERNAL void nk_sme_start_streaming_(void) {
+    __asm__ __volatile__("smstart sm" ::
+                             : "v0", "v1", "v2", "v3", "v4", "v5", "v6", "v7", "v8", "v9", "v10", "v11", "v12", "v13",
+                               "v14", "v15", "v16", "v17", "v18", "v19", "v20", "v21", "v22", "v23", "v24", "v25",
+                               "v26", "v27", "v28", "v29", "v30", "v31", "p0", "p1", "p2", "p3", "p4", "p5", "p6", "p7",
+                               "p8", "p9", "p10", "p11", "p12", "p13", "p14", "p15", "memory");
+}
 /** @brief Exit streaming SVE mode (PSTATE.SM = 0). Must pair with nk_sme_start_streaming_. */
-NK_INTERNAL void nk_sme_stop_streaming_(void) { __asm__ __volatile__("smstop sm" ::: "memory"); }
+NK_INTERNAL void nk_sme_stop_streaming_(void) {
+    __asm__ __volatile__("smstop sm" ::
+                             : "v0", "v1", "v2", "v3", "v4", "v5", "v6", "v7", "v8", "v9", "v10", "v11", "v12", "v13",
+                               "v14", "v15", "v16", "v17", "v18", "v19", "v20", "v21", "v22", "v23", "v24", "v25",
+                               "v26", "v27", "v28", "v29", "v30", "v31", "p0", "p1", "p2", "p3", "p4", "p5", "p6", "p7",
+                               "p8", "p9", "p10", "p11", "p12", "p13", "p14", "p15", "memory");
+}
 
 /**
  *  SME runtime stubs — weak definitions for symbols the compiler may reference
@@ -1668,27 +1677,30 @@ NK_INTERNAL void nk_sme_stop_streaming_(void) { __asm__ __volatile__("smstop sm"
  *    memory routines the compiler may emit inside __arm_streaming functions.
  *    Apple Clang provides these in its runtime; upstream LLVM does not. GCC
  *    needs no stub because it never emits calls to them — and must not get one,
- *    as its `arm_sme.h` declares them with C++ linkage.
+ *    as its `arm_sme.h` declares them with C++ linkage. Their stores are volatile
+ *    so that the compiler can't turn the loops back into a call: upstream LLVM
+ *    would call the stub itself, and Apple Clang calls `__sme_memset`, which
+ *    only macOS 15 and later provide.
  */
 __attribute__((weak, used)) void __arm_tpidr2_save(void) {}
 __attribute__((weak, used)) void __arm_tpidr2_restore(void *blk) { nk_unused_(blk); }
 #if defined(__clang__) // GCC's `arm_sme.h` declares these with C++ linkage, which collides here
 __attribute__((weak, target("+sme"))) void *__arm_sc_memset(void *d, int c,
                                                             __SIZE_TYPE__ n) __arm_streaming_compatible {
-    unsigned char *p = (unsigned char *)d;
+    unsigned char volatile *p = (unsigned char volatile *)d;
     for (__SIZE_TYPE__ i = 0; i < n; i++) p[i] = (unsigned char)c;
     return d;
 }
 __attribute__((weak, target("+sme"))) void *__arm_sc_memcpy(void *d, void const *s,
                                                             __SIZE_TYPE__ n) __arm_streaming_compatible {
-    unsigned char *dp = (unsigned char *)d;
+    unsigned char volatile *dp = (unsigned char volatile *)d;
     unsigned char const *sp = (unsigned char const *)s;
     for (__SIZE_TYPE__ i = 0; i < n; i++) dp[i] = sp[i];
     return d;
 }
 __attribute__((weak, target("+sme"))) void *__arm_sc_memmove(void *d, void const *s,
                                                              __SIZE_TYPE__ n) __arm_streaming_compatible {
-    unsigned char *dp = (unsigned char *)d;
+    unsigned char volatile *dp = (unsigned char volatile *)d;
     unsigned char const *sp = (unsigned char const *)s;
     if (dp < sp) {
         for (__SIZE_TYPE__ i = 0; i < n; i++) dp[i] = sp[i];

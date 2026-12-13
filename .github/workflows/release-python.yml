@@ -5,7 +5,6 @@ on:
     types: [published]
 
 permissions:
-  actions: read
   contents: read
   id-token: write
 
@@ -13,21 +12,31 @@ env:
   PYTHONUTF8: 1
 
 jobs:
+  hooks:
+    name: Check Release Commit
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Check the Release Commit
+        run: .github/scripts/check-release.sh "$GITHUB_REF_NAME"
+
   wheels:
     name: Build Python Wheels
+    needs: hooks
     uses: ./.github/workflows/_wheels.yml
-    with:
-      ref: "main"
     secrets: inherit
 
   publish_python:
     name: Publish Python Package to PyPI
     needs:
+      - hooks
       - wheels
     # Run even if some build jobs fail (e.g., due to transient network issues)
     # This ensures successfully built wheels still get published
-    if: always()
-    runs-on: ubuntu-24.04
+    if: ${{ always() && needs.hooks.result == 'success' }}
+    runs-on: ubuntu-26.04
     environment:
       name: pypi
       url: https://pypi.org/p/numkong
@@ -35,14 +44,6 @@ jobs:
       id-token: write
 
     steps:
-      - name: Live Activity · refresh
-        uses: davidpovarsky/github-automation/live-refresh@main
-        continue-on-error: true
-        with:
-          event: refresh
-          device_id: ${{ secrets.NOTIFY_DEVICE_ID }}
-          token: ${{ secrets.NOTIFY_DEVICE_TOKEN }}
-          github_token: ${{ github.token }}
       - name: Download Wheels
         # unpacks all CIBW artifacts into dist/
         # continue-on-error handles cases where some wheel jobs failed
@@ -53,39 +54,15 @@ jobs:
           path: dist
           merge-multiple: true
 
-      - name: Live Activity · refresh
-        uses: davidpovarsky/github-automation/live-refresh@main
-        continue-on-error: true
-        with:
-          event: refresh
-          device_id: ${{ secrets.NOTIFY_DEVICE_ID }}
-          token: ${{ secrets.NOTIFY_DEVICE_TOKEN }}
-          github_token: ${{ github.token }}
       - name: Download Source Distribution
         uses: actions/download-artifact@v8
         with:
           name: sdist
           path: dist
 
-      - name: Live Activity · refresh
-        uses: davidpovarsky/github-automation/live-refresh@main
-        continue-on-error: true
-        with:
-          event: refresh
-          device_id: ${{ secrets.NOTIFY_DEVICE_ID }}
-          token: ${{ secrets.NOTIFY_DEVICE_TOKEN }}
-          github_token: ${{ github.token }}
       - name: List Available Distributions
         run: ls -la dist/
 
-      - name: Live Activity · refresh
-        uses: davidpovarsky/github-automation/live-refresh@main
-        continue-on-error: true
-        with:
-          event: refresh
-          device_id: ${{ secrets.NOTIFY_DEVICE_ID }}
-          token: ${{ secrets.NOTIFY_DEVICE_TOKEN }}
-          github_token: ${{ github.token }}
       - name: Publish to PyPI
         uses: pypa/gh-action-pypi-publish@release/v1
         with:

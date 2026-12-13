@@ -1,0 +1,577 @@
+path	category	comparison	object	mode	bytes
+.clang-format	אחר	נתיב משותף שהשתנה	d018e63841e11aade203b982c3f74d011f693c25	100644	4683
+.clang-tidy	אחר	נתיב משותף שהשתנה	51e35518c5a3157461231f2d5f699cb523f06c69	100644	870
+.cmake-format.py	מימוש נוסף	נתיב משותף שהשתנה	6f2c855f235076fe286894a37e65c84e8dc073d8	100644	1214
+.editorconfig	אחר	זהה למקור	7fccd6e6480945f21a746a33faea42cda0cf64c4	100644	193
+.git-blame-ignore-revs	אחר	נתיב משותף שהשתנה	1ef977a522ef5bacada474f237a7b068dc26a5af	100644	5043
+.github/ISSUE_TEMPLATE/bug_report.yml	בנייה וכלים	נתיב משותף שהשתנה	d9b5f4ce939b21c7c257fe1ab657b3ecd66a6afb	100644	2672
+.github/ISSUE_TEMPLATE/config.yml	בנייה וכלים	נתיב משותף שהשתנה	c657f87b4446c0f111aa851fc10ce0b4a1a89b93	100644	194
+.github/ISSUE_TEMPLATE/feature_request.yml	בנייה וכלים	נתיב משותף שהשתנה	bccff9882d7c349f4d4c4bce8b1f6ffd76ed6c49	100644	1880
+.github/workflows/_wheels.yml	בנייה וכלים	ללא התאמה במקור	6d6f8b540c3e1f8d776272674bd1007b059ecd2d	100644	29051
+.github/workflows/prerelease.yml	בנייה וכלים	נתיב משותף שהשתנה	5faf4407f428f819f4dae0ad4bcc4f0806d094cb	100644	2886
+.github/workflows/release-c.yml	בנייה וכלים	נתיב משותף שהשתנה	60af7bf94caeeadd8e04235c17c1d6daef070cf7	100644	35948
+.github/workflows/release-javascript.yml	בנייה וכלים	נתיב משותף שהשתנה	c37016477d02df29ce8db060ab3f52e5a741c745	100644	17391
+.github/workflows/release-python.yml	בנייה וכלים	נתיב משותף שהשתנה	742bf69ead71f347e73a25391f57acb2118b3cdd	100644	2711
+.github/workflows/release-rust.yml	בנייה וכלים	נתיב משותף שהשתנה	6ddb2117fa6ea49f899e3040662185a6b02332b9	100644	1416
+.github/workflows/release-swift.yml	בנייה וכלים	נתיב משותף שהשתנה	68b56341064366ef9cb982adf74aa285ca1ad989	100644	2915
+.github/workflows/release.yml	בנייה וכלים	ללא התאמה במקור	67379d9e46fa006ce4a092f37c4578a9fea3c815	100644	4783
+.github/workflows/test-c.yml	בנייה וכלים	נתיב משותף שהשתנה	b90e9d7459edeb8e3f25621fc235ec38da3450ac	100644	33014
+.github/workflows/test-go.yml	בנייה וכלים	נתיב משותף שהשתנה	655e2925d4c318f395dd26e69aeb919ed30fd74e	100644	2080
+.github/workflows/test-javascript.yml	בנייה וכלים	נתיב משותף שהשתנה	7e3db5573e2e2f20dd655ca0e6593f593bd0d45e	100644	34872
+.github/workflows/test-python.yml	בנייה וכלים	נתיב משותף שהשתנה	b426bf015fc970eeac633991a71ff7ed3ef2961d	100644	3896
+.github/workflows/test-rust.yml	בנייה וכלים	נתיב משותף שהשתנה	4bffc304c478a4f6e0bfaf7a50bfcc9ed460a791	100644	6103
+.github/workflows/test-swift.yml	בנייה וכלים	נתיב משותף שהשתנה	7b919bfe42f4a250bca027ec99126a7a8f6150dd	100644	4361
+.gitignore	אחר	נתיב משותף שהשתנה	e5c82408c0811d45e2f13302341db9de23d0b9e9	100644	888
+.mailmap	אחר	זהה למקור	57be34149f15d49d535322e6e71a6016d66f4654	100644	1338
+.npmignore	אחר	נתיב משותף שהשתנה	a424b290dc3b933f55b796d16e15dad8b7edc488	100644	124
+.spi.yml	בנייה וכלים	זהה למקור	91a8070af1a0d2b8050dff3a2ca4dc3ab8f2484a	100644	342
+.swift-format	אחר	זהה למקור	2d91d07711657e78d8e1e4d7ecab40a319d2f267	100644	371
+.vscode/extensions.json	אחר	נתיב משותף שהשתנה	bad4d3285d35cc15ace48cd7011505605dd04fc5	100644	69
+.vscode/launch.json	אחר	נתיב משותף שהשתנה	0f661b53ce75220c8431d084e3602f0ecfb3bbfb	100644	2700
+.vscode/pyrightconfig.json	אחר	נתיב משותף שהשתנה	ec735b9d16e707d7c5f3857198ce935e8ee7d9d0	100644	353
+.vscode/settings.json	אחר	נתיב משותף שהשתנה	4a35b05a2e3d823fcdd243c0bae25d2b6997d5ad	100644	5946
+.vscode/tasks.json	אחר	נתיב משותף שהשתנה	e9bb21a06ba353e3d70462022e8730ad092be65a	100644	1996
+AGENTS.md	תיעוד וראיות	ללא התאמה במקור	5bd7037949596a7714fcd332ef40015aa8e6a16f	100644	1368
+CITATION.cff	אחר	נתיב משותף שהשתנה	7150269a8be38ba7510a06365eb0be3f20fc952a	100644	3163
+CMakeLists.txt	אחר	נתיב משותף שהשתנה	3310f5590e0d2f05f3755718623dd9b1ee882cba	100644	40936
+CODE_OF_CONDUCT.md	תיעוד וראיות	נתיב משותף שהשתנה	3166d95e751cc70b93f996d2ab1cdbf7c0c8ead8	100644	5217
+CONTRIBUTING.md	תיעוד וראיות	נתיב משותף שהשתנה	5efd97e2c04b3c939ad33051d56a55efe352215b	100644	25001
+Cargo.toml	בנייה וכלים	נתיב משותף שהשתנה	86329db5207693373b51cb8ba97da535aca20921	100644	1585
+LICENSE	אחר	זהה למקור	261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64	100644	11357
+MANIFEST.in	אחר	ללא התאמה במקור	a4710456e6092107e12685b4521414ababf305a7	100644	206
+PROJECT_BOARD.md	תיעוד וראיות	ללא התאמה במקור	720b9a33fd3eb2ee8ccf466e98ef8ce4af8f9e08	100644	1330
+Package.swift	בנייה וכלים	נתיב משותף שהשתנה	46d55ffec1d8b4ef758713594eae8255d36e93b6	100644	3287
+README.md	תיעוד וראיות	נתיב משותף שהשתנה	6f91afc52f1b9abd05ea502190ffb2262ee84bd4	100644	53606
+VERSION	אחר	נתיב משותף שהשתנה	a33192706f38337395bcd5dc1da0449afdb3af4f	100644	5
+bench/README.md	תיעוד וראיות	נתיב משותף שהשתנה	130b93fef99e4066dbb469b3db92efab7630926c	100644	8906
+bench/bench-browser.html	בדיקות	ללא התאמה במקור	81efcf8e47569f97fda28943aff3d33d1da2e494	100644	11610
+bench/bench.cpp	בדיקות	ללא התאמה במקור	2c8a696b5d84eea2b04546363264117d2c3251df	100644	17069
+bench/bench.hpp	בדיקות	ללא התאמה במקור	82a94ce844a9e92675983d001b4d04ef48103830	100644	37787
+bench/bench.js	בדיקות	ללא התאמה במקור	f4c2c9b5f65ff75e6f072e64684d214a072a4337	100644	4061
+bench/bench.mjs	בדיקות	ללא התאמה במקור	ea70c6c08f478cbe419959d5449bb4a3bc3d2a34	100644	22818
+bench/bench_attention.cpp	בדיקות	ללא התאמה במקור	f608f943831c0784792166eaf45135118759423a	100644	5712
+bench/bench_cast.cpp	בדיקות	ללא התאמה במקור	774700aac549ca8f80ec2ae71762b92282e9e682	100644	16176
+bench/bench_cross_amx.cpp	בדיקות	ללא התאמה במקור	31ccc8f1ab7c476ad794b00a4f2b3096eba3acf3	100644	4593
+bench/bench_cross_arm.cpp	בדיקות	ללא התאמה במקור	599f2ec534d2f646230621b88b6ebab113a21948	100644	17322
+bench/bench_cross_blas.cpp	בדיקות	ללא התאמה במקור	ca8ca228951c6b68c8584c30484896b58fd55e7b	100644	15155
+bench/bench_cross_loongarch.cpp	בדיקות	ללא התאמה במקור	ff515a8ab133950c005c5851e499029955efc414	100644	7309
+bench/bench_cross_power.cpp	בדיקות	ללא התאמה במקור	4adca98319ca7f248d185351f55c5161c66af312	100644	5513
+bench/bench_cross_rvv.cpp	בדיקות	ללא התאמה במקור	ad9576321cf7d61652e37da001b2d03364b84fc8	100644	8608
+bench/bench_cross_serial.cpp	בדיקות	ללא התאמה במקור	94f880333dafbf9e8a8554391cca00196b7c3bdd	100644	11723
+bench/bench_cross_sme.cpp	בדיקות	ללא התאמה במקור	85f35e5b81211811edc96f23faf34d2557ab6e76	100644	11175
+bench/bench_cross_wasm.cpp	בדיקות	ללא התאמה במקור	c7ab3f0bf2c2015f082acc22bf7b3ab93522a6cb	100644	11667
+bench/bench_cross_x86.cpp	בדיקות	ללא התאמה במקור	70fa0508477bbc4c18681e7dbdc978fa2a8c6cdf	100644	35425
+bench/bench_curved.cpp	בדיקות	ללא התאמה במקור	8d97abaf66c781d5a5415be62db7fe147f38d6f0	100644	10953
+bench/bench_dot.cpp	בדיקות	ללא התאמה במקור	8fcfdba7113b848e929d1d96cba2563e7c8b864a	100644	15712
+bench/bench_each.cpp	בדיקות	ללא התאמה במקור	f77fb4c9fac8321203f20e4359e4cf676222a5ac	100644	32090
+bench/bench_geospatial.cpp	בדיקות	ללא התאמה במקור	97d5bc9c8332eae21f7be323ad1f5fcf8bb9b1fa	100644	5446
+bench/bench_maxsim.cpp	בדיקות	ללא התאמה במקור	2257458d56448c0ea18dae0b5b4651699b31857d	100644	8350
+bench/bench_mesh.cpp	בדיקות	ללא התאמה במקור	b8d3dc5831b34981f2db0d158de34a2e71b9c3e9	100644	7496
+bench/bench_probability.cpp	בדיקות	ללא התאמה במקור	9c0c4dc820350690ad3dd5ec649272cf2169c10c	100644	2507
+bench/bench_reduce.cpp	בדיקות	ללא התאמה במקור	486ebb913dfa53b5ef4cf0fe092ed462f16538f0	100644	25006
+bench/bench_set.cpp	בדיקות	ללא התאמה במקור	467371db798bb3f1646c485aa3e08de411e1bd1f	100644	3145
+bench/bench_sparse.cpp	בדיקות	ללא התאמה במקור	a6d1db9bb6fa883aa9015920b0774d1da0fe58d9	100644	9810
+bench/bench_spatial.cpp	בדיקות	ללא התאמה במקור	3183fd5fb5a95f1ae86f65defc0ffe80907e7a5f	100644	22502
+bench/bench_trigonometry.cpp	בדיקות	ללא התאמה במקור	f2cb474b2e26fa6bc9666637bd43d4c62d04925a	100644	6662
+bench/swift/Bench.swift	בדיקות	נתיב משותף שהשתנה	322ef20421d57b02488105d3f6fe92842c86d520	100644	29914
+binding.gyp	אחר	ללא התאמה במקור	9923bd9c0c8983ff3aadac61b5cf07431c662fcf	100644	7494
+build.rs	מימוש נוסף	נתיב משותף שהשתנה	af5c32f656cbeba2166b39f9b21d08078a7bd854	100644	17825
+c/dispatch.h	מימוש נוסף	ללא התאמה במקור	dbc0d0b79b3127b80d5f6dbe77424ad4c3d24896	100644	24948
+c/dispatch_bf16.c	מימוש נוסף	ללא התאמה במקור	cd38ea5c8ea4d39335d0784aeacc13a4de9a0713	100644	32233
+c/dispatch_bf16c.c	מימוש נוסף	ללא התאמה במקור	ce6ffc0af2b4d3f4fcf2c271319d649981f7e4a5	100644	2317
+c/dispatch_e2m3.c	מימוש נוסף	ללא התאמה במקור	c93aa52405ed346b23e50337f5f0e9ab7411c5ea	100644	19947
+c/dispatch_e3m2.c	מימוש נוסף	ללא התאמה במקור	566d8f71b258fdb1be3a0277f41b10f822e79c0d	100644	18665
+c/dispatch_e4m3.c	מימוש נוסף	ללא התאמה במקור	61a7597b219b8aaa88522c4e70566fb91e8057e8	100644	21411
+c/dispatch_e5m2.c	מימוש נוסף	ללא התאמה במקור	9da4cd15f3a8b68519ee9cad4594594b70245c30	100644	22517
+c/dispatch_f16.c	מימוש נוסף	ללא התאמה במקור	8a25181b7b6a6a4aef31c7f55bc1605c6be3fcd0	100644	32065
+c/dispatch_f16c.c	מימוש נוסף	ללא התאמה במקור	aa3f30d6f3a249b7497c9de871d0b77c8ba557ae	100644	2463
+c/dispatch_f32.c	מימוש נוסף	ללא התאמה במקור	97af94ae92df8e05c975b21d33f06786ce1d6aba	100644	32294
+c/dispatch_f32c.c	מימוש נוסף	ללא התאמה במקור	1d977de6b6bcf60d9b0bfb27b3f8a08332353e46	100644	5397
+c/dispatch_f64.c	מימוש נוסף	ללא התאמה במקור	38c7875c0e704886338ba025d1ed74ffd7a85368	100644	26951
+c/dispatch_f64c.c	מימוש נוסף	ללא התאמה במקור	87c752eeb7678828f185270bd3614dfae1dee830	100644	5300
+c/dispatch_i16.c	מימוש נוסף	ללא התאמה במקור	0e92f68d415ab2224e48e3afcd238a4578c11d63	100644	5193
+c/dispatch_i32.c	מימוש נוסף	ללא התאמה במקור	52e82c1ad1ed7fb6dc9c2ed0c6f68898851f596b	100644	4867
+c/dispatch_i4.c	מימוש נוסף	ללא התאמה במקור	4a817c739dc34acc10a4ec9351faa93322bdd0ee	100644	9833
+c/dispatch_i64.c	מימוש נוסף	ללא התאמה במקור	2470970e633dc774cdb8e27ae1f7caa16c2a1ccd	100644	4557
+c/dispatch_i8.c	מימוש נוסף	ללא התאמה במקור	cb8de928cf2caa69775e416f0161d86b6bee3b48	100644	24552
+c/dispatch_other.c	מימוש נוסף	ללא התאמה במקור	f9657cadb40b92d665b47c07099ac48443eb2124	100644	15111
+c/dispatch_u1.c	מימוש נוסף	ללא התאמה במקור	ec79e19d0463e721342a6fba29bbfbcfbf3eaf6d	100644	12883
+c/dispatch_u16.c	מימוש נוסף	ללא התאמה במקור	2eb5d7c08aaeb80a570a3b32abe381430ee2b497	100644	6853
+c/dispatch_u32.c	מימוש נוסף	ללא התאמה במקור	6c1d644ba628a14af911da8cb4b3a616210d0d0c	100644	6643
+c/dispatch_u4.c	מימוש נוסף	ללא התאמה במקור	22d32df7f96a1c82ee0cb454ee63c4548ac6394e	100644	9833
+c/dispatch_u64.c	מימוש נוסף	ללא התאמה במקור	7d8c3ad980576337eeb252139e5276a27dc54eef	100644	5449
+c/dispatch_u8.c	מימוש נוסף	ללא התאמה במקור	4955fecee6a57329cba706fb9ec45e1de09bfa49	100644	25742
+c/numkong.c	מימוש נוסף	ללא התאמה במקור	b3cb29d9ee2b5c2a21ff2e77647e7ddc518db924	100644	44323
+c/parallel.c	מימוש נוסף	ללא התאמה במקור	20d43c0970ff90517c077d07645805390716ab15	100644	4440
+c/parallel.h	מימוש נוסף	ללא התאמה במקור	7c20f5f19c552b75d4b306b13c1fee5e0286a2cf	100644	1653
+cmake/nk_arm_isa_probes.cmake	אחר	ללא התאמה במקור	c95a12fdca000a8a5a875760a5aa1cd2e28d0087	100644	3330
+cmake/nk_isa_probe.cmake	אחר	ללא התאמה במקור	cd1cfbb4f12a5f4a7d975bdc0c7e2681f273c31f	100644	5615
+cmake/nk_loongarch_isa_probes.cmake	אחר	ללא התאמה במקור	1d8c7730b350d5876b4da242abef81df2b607d49	100644	474
+cmake/nk_math_lib.cmake	אחר	ללא התאמה במקור	2e0508e166ed6f9e41e0de002f5985da69c3382c	100644	1432
+cmake/nk_power_isa_probes.cmake	אחר	ללא התאמה במקור	092cdfefe7cb2a22ce5332a28766e3bc40f1bc50	100644	454
+cmake/nk_riscv_isa_probes.cmake	אחר	ללא התאמה במקור	b295302eeb456e7921b94b2836d1d146091228e7	100644	775
+cmake/nk_x86_isa_probes.cmake	אחר	ללא התאמה במקור	b62fb1b896cfef766ee9ba528eedf78f32238111	100644	1494
+cmake/toolchain-aarch64-gnu.cmake	אחר	נתיב משותף שהשתנה	de61351152c562dac866e453ad949752f1600439	100644	6020
+cmake/toolchain-android-arm64.cmake	אחר	ללא התאמה במקור	028622f656dba52928896728611bc8bb34e919fa	100644	865
+cmake/toolchain-android-armv7.cmake	אחר	ללא התאמה במקור	5401ff026238b768f3c14585e67022102ecb48cf	100644	894
+cmake/toolchain-loongarch64-gnu.cmake	אחר	נתיב משותף שהשתנה	29b3f6b94076867239bca08e6d0342556c240dad	100644	5951
+cmake/toolchain-ppc64le-gnu.cmake	אחר	נתיב משותף שהשתנה	85c6c28c4fa796033491fa254a61502683f81b64	100644	5649
+cmake/toolchain-riscv64-gnu.cmake	אחר	נתיב משותף שהשתנה	eb8308ab56abbf56e9a7a1ce3529ee633c12bca5	100644	6235
+cmake/toolchain-riscv64-llvm.cmake	אחר	נתיב משותף שהשתנה	047cd41975021781a7994e09112e9fbfadfd63ad	100644	4801
+cmake/toolchain-wasi.cmake	אחר	ללא התאמה במקור	90c0de3a8a9b5d01385a0cd734b3b97c72025c46	100644	4835
+cmake/toolchain-wasm.cmake	אחר	ללא התאמה במקור	5e2fc4b881fcf73f6e8e35c571059d04f89173ed	100644	2485
+cmake/toolchain-wasm64.cmake	אחר	ללא התאמה במקור	63b537f5dcc8eb40e2275c1ed5d9cb394f23aaf9	100644	2306
+cmake/toolchain-x86_64-llvm.cmake	אחר	נתיב משותף שהשתנה	e63bb33855b0ff3d1caa4d811c51f33035ef9fef	100644	1621
+go.mod	אחר	נתיב משותף שהשתנה	183d4df49d5978ecb50e3f7c2287c2597a429b3d	100644	48
+golang/README.md	תיעוד וראיות	נתיב משותף שהשתנה	e3c598d98f635ba31563733536d81c0cf5d45881	100644	16042
+golang/bench_test.go	בדיקות	ללא התאמה במקור	132e5d8364a285861417612700cbf84c83463867	100644	865
+golang/dot.go	מימוש נוסף	נתיב משותף שהשתנה	3202a2b1e3912e1746eac2a0325419eed25e663c	100644	1690
+golang/dots.go	מימוש נוסף	נתיב משותף שהשתנה	5d31b658c47b9fc78a6dc8d157033c01fe1b6f8d	100644	6828
+golang/geospatial.go	מימוש נוסף	נתיב משותף שהשתנה	3be966f2214a286401d682653258dd60adbc8de2	100644	2748
+golang/matrix.go	מימוש נוסף	נתיב משותף שהשתנה	fdb55d2ab75056a386ab0b344a184479ad544db8	100644	13673
+golang/maxsim.go	מימוש נוסף	נתיב משותף שהשתנה	1287e33b87190438eff1b06c8ace54dba4c01280	100644	1817
+golang/numkong.go	מימוש נוסף	נתיב משותף שהשתנה	54a48b77fc98d95f6264ccfbdaf574e6863246bf	100644	5077
+golang/packed.go	מימוש נוסף	ללא התאמה במקור	89c7ac6bc22abb73d4d65813fa348433938cfb3f	100644	4035
+golang/probability.go	מימוש נוסף	נתיב משותף שהשתנה	4d457b45a1574c80a54f8b36d845f12529762bac	100644	1790
+golang/set.go	מימוש נוסף	נתיב משותף שהשתנה	889b713970ee3f1a27d75f877e4eeb29a8813ed7	100644	2341
+golang/sets.go	מימוש נוסף	נתיב משותף שהשתנה	4f8fe65add5866af77cd3c02db802d3cc14810f4	100644	3973
+golang/spatial.go	מימוש נוסף	נתיב משותף שהשתנה	143f1108863e373615007377f40a42108a7ef42a	100644	5154
+golang/spatials.go	מימוש נוסף	נתיב משותף שהשתנה	06ac4dd931e7a4dea98cace11ceb8df798e131ea	100644	13741
+golang/unit_test.go	בדיקות	ללא התאמה במקור	3b56c1c6abc7120217f4936f6d0054f300a49dcc	100644	35263
+include/README.md	תיעוד וראיות	ללא התאמה במקור	b3aff21c10000c778b0c2d630502dd848e6a71fd	100644	29254
+include/cnumkong_module.c	מימוש נוסף	ללא התאמה במקור	cbaa6db485f020d1261f9a1e35ae05ee64aaa091	100644	433
+include/module.modulemap	אחר	ללא התאמה במקור	d8fc05e6fb92dc7edda6b9d2aa42f1852a364387	100644	2878
+include/numkong/attention.h	מימוש נוסף	ללא התאמה במקור	eba7ac638d956deca50a0c37396e78a242ab60db	100644	1197
+include/numkong/attention/sapphireamx.h	מימוש נוסף	נתיב משותף שהשתנה	eae20cce367930188405886991fccd1ba85c7228	100644	67164
+include/numkong/attention/sme.h	מימוש נוסף	נתיב משותף שהשתנה	8e9d155c232d9804fa04b1ae610cd9be5b0932ad	100644	147206
+include/numkong/capabilities.h	מימוש נוסף	ללא התאמה במקור	cf0e52f67d9581420b404a1244d7adec8f460761	100644	45014
+include/numkong/cast.h	מימוש נוסף	ללא התאמה במקור	2d2b9d0004508d646022692ab313e85fd581421a	100644	10987
+include/numkong/cast.hpp	אחר	ללא התאמה במקור	381df5ce4621d322e2d0cbf7a9c01e38cfb8747d	100644	1559
+include/numkong/cast/README.md	תיעוד וראיות	נתיב משותף שהשתנה	1a5184d14cdad570c705d8a21001529b04dc8486	100644	28791
+include/numkong/cast/diamond.h	מימוש נוסף	נתיב משותף שהשתנה	d45d9c049365baf32a4eb6764d65eaaf7dc551f9	100644	2107
+include/numkong/cast/haswell.h	מימוש נוסף	נתיב משותף שהשתנה	004df42868cf9bfa8c9d5514695faa9a51aa6270	100644	46501
+include/numkong/cast/icelake.h	מימוש נוסף	נתיב משותף שהשתנה	5b3c473ee3c2dcdaa15f5fe6812fe2a352ad5e71	100644	29886
+include/numkong/cast/loongsonasx.h	מימוש נוסף	נתיב משותף שהשתנה	647e286088f26a90028a72b7b966c4084ef54c4e	100644	14691
+include/numkong/cast/neon.h	מימוש נוסף	נתיב משותף שהשתנה	a387f0eeb6e38096603a4c94ad5f0ed6794114fb	100644	67810
+include/numkong/cast/powervsx.h	מימוש נוסף	נתיב משותף שהשתנה	a6a044075e9360e4af43645789a060d9855024eb	100644	21045
+include/numkong/cast/rvv.h	מימוש נוסף	נתיב משותף שהשתנה	3e4fbf04855fd779028295925445a7662ae1c0cf	100644	56570
+include/numkong/cast/sapphire.h	מימוש נוסף	נתיב משותף שהשתנה	c36cf91501e5952db045d6734b0a2e51c0954435	100644	15865
+include/numkong/cast/serial.h	מימוש נוסף	נתיב משותף שהשתנה	219d722cf318f8fbf777d220caf571b61d754ffd	100644	97203
+include/numkong/cast/skylake.h	מימוש נוסף	נתיב משותף שהשתנה	21c4369c184ae2a2d958f9729d73aa81477fbc41	100644	56486
+include/numkong/cast/v128relaxed.h	מימוש נוסף	נתיב משותף שהשתנה	b5de4fc28929d5aaec44bc17072d4e9135e3951f	100644	30486
+include/numkong/curved.h	מימוש נוסף	ללא התאמה במקור	da8a21b967d72cae2331303881cebf666660a8c1	100644	23019
+include/numkong/curved.hpp	אחר	ללא התאמה במקור	0178dc4115601ec817451d46eb1080278c0fa946	100644	6623
+include/numkong/curved/README.md	תיעוד וראיות	נתיב משותף שהשתנה	503e2a187b1a47428ab791845cbe99b5eab69f1d	100644	23111
+include/numkong/curved/genoa.h	מימוש נוסף	נתיב משותף שהשתנה	039c71811eae5e53900c2af975251393a27deee4	100644	7841
+include/numkong/curved/haswell.h	מימוש נוסף	נתיב משותף שהשתנה	739fe70741c3de7b652a59f44067bf1b7f4efe81	100644	12376
+include/numkong/curved/neon.h	מימוש נוסף	נתיב משותף שהשתנה	25565bc52417fda49d6f7ed36dcf5e352e76c80d	100644	15363
+include/numkong/curved/neonbfdot.h	מימוש נוסף	נתיב משותף שהשתנה	88c42e72fd1a7ff5d332390da99b9d3953860270	100644	9065
+include/numkong/curved/rvv.h	מימוש נוסף	נתיב משותף שהשתנה	d53c8ce990c1c41038deec51f25ddfd2926c097c	100644	16884
+include/numkong/curved/serial.h	מימוש נוסף	נתיב משותף שהשתנה	46e93922e548fc392ccd947a540eca6581534145	100644	13818
+include/numkong/curved/skylake.h	מימוש נוסף	נתיב משותף שהשתנה	234de32c06406e452128c5ceb6d63dacbb48c81e	100644	22503
+include/numkong/curved/smef64.h	מימוש נוסף	נתיב משותף שהשתנה	09afe6c52011a95687392fc28fb085660c6a213f	100644	27642
+include/numkong/dot.h	מימוש נוסף	ללא התאמה במקור	8c2ae9cd0e0f1977f3855b3b5560b50cacf41cd1	100644	49549
+include/numkong/dot.hpp	אחר	ללא התאמה במקור	4888b840a938fca2fae2757393a42b9061ac09a0	100644	4811
+include/numkong/dot/README.md	תיעוד וראיות	נתיב משותף שהשתנה	cdbe5e67697c6269dbdaaeb6d19ab137f5d41262	100644	51688
+include/numkong/dot/alder.h	מימוש נוסף	נתיב משותף שהשתנה	a5ac4f7ad07c1c23634f1d815c7a9d3de0105a74	100644	30736
+include/numkong/dot/diamond.h	מימוש נוסף	נתיב משותף שהשתנה	b94b53a74aaa3c1f1e017a36c41b2b49980a1dc3	100644	6538
+include/numkong/dot/genoa.h	מימוש נוסף	נתיב משותף שהשתנה	b54ac6ac8c23ae331cfd0d9cc10c25fee8409b4e	100644	14592
+include/numkong/dot/haswell.h	מימוש נוסף	נתיב משותף שהשתנה	903c78d0bd08405aabbe80ab3c3423ee327d2f92	100644	101873
+include/numkong/dot/icelake.h	מימוש נוסף	נתיב משותף שהשתנה	2ca3abcb39ec986d03083a622b9492834ed780a4	100644	54893
+include/numkong/dot/loongsonasx.h	מימוש נוסף	נתיב משותף שהשתנה	ab67556eb1b9a4be26bf4b8f6a22ed3f5a24580f	100644	37584
+include/numkong/dot/neon.h	מימוש נוסף	נתיב משותף שהשתנה	fd7da75ba19d4cdcedcabd9d1fb744f6d2542d4c	100644	46084
+include/numkong/dot/neonbfdot.h	מימוש נוסף	נתיב משותף שהשתנה	b5b736f25b9a53142c6d00225748ec9e8808148c	100644	11953
+include/numkong/dot/neonfhm.h	מימוש נוסף	נתיב משותף שהשתנה	7a3815a8b39e94d36b63cd06dd8a9d4721c45f18	100644	18292
+include/numkong/dot/neonfp8.h	מימוש נוסף	נתיב משותף שהשתנה	1820898dc86d2aab3d1f734ffe263b45406c3481	100644	14889
+include/numkong/dot/neonsdot.h	מימוש נוסף	נתיב משותף שהשתנה	ed573f9456d07cb86b451fa24ffd066b39190739	100644	31707
+include/numkong/dot/powervsx.h	מימוש נוסף	נתיב משותף שהשתנה	6521f462b6704eaf42502aeca1a255d07c9ba120	100644	38988
+include/numkong/dot/rvv.h	מימוש נוסף	נתיב משותף שהשתנה	b2b5f183c9e1dc13090f5bc0bf741f009e607e93	100644	48026
+include/numkong/dot/rvvbb.h	מימוש נוסף	נתיב משותף שהשתנה	6c6fd483e6231bb619616378268710dad7cef5da	100644	2384
+include/numkong/dot/rvvbf16.h	מימוש נוסף	נתיב משותף שהשתנה	be65b777cf613365d1dd0233d04ec4769a283eb4	100644	6198
+include/numkong/dot/rvvhalf.h	מימוש נוסף	נתיב משותף שהשתנה	0c69d80bff2b9f98e61b45495972453f917ff954	100644	6500
+include/numkong/dot/sapphire.h	מימוש נוסף	ללא התאמה במקור	fd87a1f1bf34712a90be1c58c0cb075264053582	100644	7252
+include/numkong/dot/serial.h	מימוש נוסף	נתיב משותף שהשתנה	9657c2b1d16317344ab4f2641fb3e0018d96492b	100644	47176
+include/numkong/dot/sierra.h	מימוש נוסף	נתיב משותף שהשתנה	d44cd35ffcdbf667fe783c8cf0fe9301aa817cf7	100644	22316
+include/numkong/dot/skylake.h	מימוש נוסף	נתיב משותף שהשתנה	8de804fd30ca50a0f892975400f508ffadfd4a12	100644	67923
+include/numkong/dot/sve.h	מימוש נוסף	נתיב משותף שהשתנה	954a3ac3c108dc172733456a7e111fc65a1c6ce1	100644	26458
+include/numkong/dot/svebfdot.h	מימוש נוסף	נתיב משותף שהשתנה	85f0c7efa284e7218832b0f5bde55302e4943d1b	100644	2696
+include/numkong/dot/svehalf.h	מימוש נוסף	נתיב משותף שהשתנה	0367eed4eb6506ae760fe94cef7428e59b65b2d7	100644	9087
+include/numkong/dot/svesdot.h	מימוש נוסף	נתיב משותף שהשתנה	29537efcd93992ead0aeff4086c32472dd1c64b4	100644	3378
+include/numkong/dot/v128relaxed.h	מימוש נוסף	נתיב משותף שהשתנה	ad54d38bca5583e32fff62e2ddce3cc19a9ca253	100644	69462
+include/numkong/dots.h	מימוש נוסף	ללא התאמה במקור	cc97ffc080c0b1a2617cd365b622e8e34581c331	100644	193484
+include/numkong/dots.hpp	אחר	ללא התאמה במקור	bf984a6e6aa380695adc08cd39d12588a846ea68	100644	36443
+include/numkong/dots/README.md	תיעוד וראיות	נתיב משותף שהשתנה	626cfefa7365f8cbf74f932f50d49d8b7e3b3f10	100644	59895
+include/numkong/dots/alder.h	מימוש נוסף	נתיב משותף שהשתנה	419fa02726cda3fdb0de5bf77220f114336621cd	100644	7879
+include/numkong/dots/diamond.h	מימוש נוסף	נתיב משותף שהשתנה	59058f49a7a8426bae0d00afc42cd0a0044cd388	100644	4975
+include/numkong/dots/genoa.h	מימוש נוסף	נתיב משותף שהשתנה	0a19adfb11536dea45ceee6b2b0a05c5f614677b	100644	6583
+include/numkong/dots/graniteamx.h	מימוש נוסף	נתיב משותף שהשתנה	f7934fea9abda3400511772eaabda355d32abceb	100644	61946
+include/numkong/dots/haswell.h	מימוש נוסף	נתיב משותף שהשתנה	96d0887f156ea624d7466f477f5d14fd30c1cf25	100644	24764
+include/numkong/dots/icelake.h	מימוש נוסף	נתיב משותף שהשתנה	0839525f465860c632ef89fbbfd1d9c34d725d14	100644	13290
+include/numkong/dots/loongsonasx.h	מימוש נוסף	נתיב משותף שהשתנה	eb6a0929fff000e4717ff4ced732914746ea5f60	100644	13543
+include/numkong/dots/neon.h	מימוש נוסף	נתיב משותף שהשתנה	4ada8bb4032a6ca6e50dc2c183257aa3359e31b2	100644	8523
+include/numkong/dots/neonbfdot.h	מימוש נוסף	נתיב משותף שהשתנה	721fc3b51c6d24fd1731769f50b3357604efec58	100644	2531
+include/numkong/dots/neonfhm.h	מימוש נוסף	נתיב משותף שהשתנה	39c5ff52d4cef2df8725fe5f8678dfb6e6408972	100644	5857
+include/numkong/dots/neonfp8.h	מימוש נוסף	נתיב משותף שהשתנה	6989e6267453f0cb7a5222b0c0b125248fdba27e	100644	6224
+include/numkong/dots/neonsdot.h	מימוש נוסף	נתיב משותף שהשתנה	f4654f998f6c94ff296431c5abdc480b836a331d	100644	10518
+include/numkong/dots/powervsx.h	מימוש נוסף	נתיב משותף שהשתנה	aa586083c1da6d3e1172de13b7ca3e7d64e0ad3a	100644	14440
+include/numkong/dots/rvv.h	מימוש נוסף	נתיב משותף שהשתנה	e4a05344c11af7525f03a598361b0f5b78c322e0	100644	157851
+include/numkong/dots/sapphireamx.h	מימוש נוסף	נתיב משותף שהשתנה	a19487a0ed602c5915fc5572600896f62100ba9f	100644	217648
+include/numkong/dots/serial.h	מימוש נוסף	נתיב משותף שהשתנה	0176e19433eba9175915798de2dadc8852cdb258	100644	297650
+include/numkong/dots/sierra.h	מימוש נוסף	נתיב משותף שהשתנה	7e1fb2b923a12372873bdbf7f7c2253f5ff72219	100644	6196
+include/numkong/dots/skylake.h	מימוש נוסף	נתיב משותף שהשתנה	ec75cbabbb7641a894de027318623c3bcf245635	100644	16077
+include/numkong/dots/sme.h	מימוש נוסף	נתיב משותף שהשתנה	2a5f103a2a0f460b4931d2a3cc59915ea2f1d38c	100644	317645
+include/numkong/dots/smebi32.h	מימוש נוסף	נתיב משותף שהשתנה	52f11779083e053816deaeb088ced8d042e7cb68	100644	28138
+include/numkong/dots/smef64.h	מימוש נוסף	נתיב משותף שהשתנה	0f1aa0ac01f8a938e4b5d4d3b797307daf01015e	100644	83336
+include/numkong/dots/smehalf.h	מימוש נוסף	ללא התאמה במקור	6b824d7210d9a6c7c7a74ff280d1a1c450bbe1d5	100644	1467
+include/numkong/dots/v128relaxed.h	מימוש נוסף	נתיב משותף שהשתנה	5d5a83e978b0f777017eb2bfade1bf18b3444ab1	100644	26189
+include/numkong/each.h	מימוש נוסף	ללא התאמה במקור	50c7c74fa980514ac4d7fbe64b3ed283d8211eea	100644	119705
+include/numkong/each.hpp	אחר	ללא התאמה במקור	cb7c78f864ca43866aaf22c03646964142a18625	100644	24791
+include/numkong/each/README.md	תיעוד וראיות	נתיב משותף שהשתנה	0c703396ac8af7d4cab59785e55f4e405d1d5bc7	100644	50611
+include/numkong/each/haswell.h	מימוש נוסף	נתיב משותף שהשתנה	f7cd346bafae257dbe599553c83866bc866be0b8	100644	75613
+include/numkong/each/icelake.h	מימוש נוסף	נתיב משותף שהשתנה	07ded7cb919103d5ff15bec4368463836ef23301	100644	10364
+include/numkong/each/neon.h	מימוש נוסף	נתיב משותף שהשתנה	aa752c93575fadf355e0db19fea6f7adc82c447e	100644	51401
+include/numkong/each/neonbfdot.h	מימוש נוסף	נתיב משותף שהשתנה	d4b7bd14b4c24f8ab18196d5dcad9d5ecac4073f	100644	9598
+include/numkong/each/neonhalf.h	מימוש נוסף	נתיב משותף שהשתנה	6b82efb5afcf13590be9948b8780ca9486dc0346	100644	12642
+include/numkong/each/rvv.h	מימוש נוסף	נתיב משותף שהשתנה	b4f61de459698aaa93918ef8140129bcc2c6b90b	100644	72287
+include/numkong/each/sapphire.h	מימוש נוסף	נתיב משותף שהשתנה	bf67e787f62b65561903da4968dec39dabf7cb79	100644	15553
+include/numkong/each/serial.h	מימוש נוסף	נתיב משותף שהשתנה	572f31d44f0631a5c8c121359d45534c05a18b01	100644	20440
+include/numkong/each/skylake.h	מימוש נוסף	נתיב משותף שהשתנה	56ed57cdc7bc102a00d24cae1aa50b73be89de1e	100644	68097
+include/numkong/each/v128relaxed.h	מימוש נוסף	נתיב משותף שהשתנה	8e54ae29697d23e6b904546278120cff04ce8983	100644	23906
+include/numkong/geospatial.h	מימוש נוסף	ללא התאמה במקור	9567c0460228af96d268083921b490c5123fe01d	100644	18988
+include/numkong/geospatial.hpp	אחר	ללא התאמה במקור	1ebb9e26fd6f9314aea8a1cf0f2e5fe9a27b19e3	100644	13036
+include/numkong/geospatial/README.md	תיעוד וראיות	נתיב משותף שהשתנה	4558490f42f4357326465b94cb30740fd89eb557	100644	12980
+include/numkong/geospatial/haswell.h	מימוש נוסף	נתיב משותף שהשתנה	c4d89708182ceb15488b460aef6a993add24f7f2	100644	37313
+include/numkong/geospatial/neon.h	מימוש נוסף	נתיב משותף שהשתנה	dc5a12783ac2b2dd80fa64f55f0b30c1f07fdea6	100644	35588
+include/numkong/geospatial/rvv.h	מימוש נוסף	נתיב משותף שהשתנה	7c3d880afc7275f16a404c6d40d5b6c50bbf82ed	100644	42764
+include/numkong/geospatial/serial.h	מימוש נוסף	נתיב משותף שהשתנה	8f054f2adf50f153eadcab06b41e5d3ce76291c2	100644	15762
+include/numkong/geospatial/skylake.h	מימוש נוסף	נתיב משותף שהשתנה	d4347068492e8dee1bd93702673c35ee32391841	100644	36496
+include/numkong/geospatial/v128relaxed.h	מימוש נוסף	נתיב משותף שהשתנה	2757f7fd59c465a1fc09f5312e5435b806a59979	100644	39036
+include/numkong/matrix.hpp	אחר	נתיב משותף שהשתנה	d996c95ed1fe9133c453bc5e2645ff66ebd650d9	100644	15615
+include/numkong/maxsim.h	מימוש נוסף	ללא התאמה במקור	424796bf0dfd687746be1cb626b69b8b80f6f90c	100644	31853
+include/numkong/maxsim.hpp	אחר	ללא התאמה במקור	cf53ade70c6e62aa72fe12d1843b595b9caab5c8	100644	6232
+include/numkong/maxsim/README.md	תיעוד וראיות	נתיב משותף שהשתנה	b0a591ad1b1939de638708dd2da312d0523e4801	100644	15934
+include/numkong/maxsim/alder.h	מימוש נוסף	נתיב משותף שהשתנה	fd62f8b0a6862b74a86bd79a3e7bde4a5948bd8d	100644	30890
+include/numkong/maxsim/genoa.h	מימוש נוסף	נתיב משותף שהשתנה	51f50067057187dd1cef0b58d020e1cfb695ee37	100644	5643
+include/numkong/maxsim/haswell.h	מימוש נוסף	נתיב משותף שהשתנה	a4068c1566c80cd94f3c86c1ea701ea77bcbd54b	100644	34543
+include/numkong/maxsim/icelake.h	מימוש נוסף	נתיב משותף שהשתנה	6c208295babb7822bd746eb41963432f6b3c97ad	100644	29387
+include/numkong/maxsim/neonsdot.h	מימוש נוסף	נתיב משותף שהשתנה	f0280ff383ce1e8828ace653f455ef2697122164	100644	21984
+include/numkong/maxsim/sapphireamx.h	מימוש נוסף	נתיב משותף שהשתנה	5311bc6129e67390d813eb3a3455b4add041f7a6	100644	50188
+include/numkong/maxsim/serial.h	מימוש נוסף	נתיב משותף שהשתנה	c83e2fda1c1a165f8e49f37188e993e667718c2b	100644	26669
+include/numkong/maxsim/sme.h	מימוש נוסף	נתיב משותף שהשתנה	119490b39ca253b7559410d3296d3760c0bf1f71	100644	61193
+include/numkong/maxsim/v128relaxed.h	מימוש נוסף	נתיב משותף שהשתנה	b0b56968a4b4cef4c0cc20656bd54436f730fc01	100644	14676
+include/numkong/mesh.h	מימוש נוסף	ללא התאמה במקור	bf14c19c3c824ddbd384b3e7eb35cc1df5b5d743	100644	40248
+include/numkong/mesh.hpp	אחר	ללא התאמה במקור	006ed5dad9d1c09ae6385624dd66d2c62fedfb6d	100644	38955
+include/numkong/mesh/README.md	תיעוד וראיות	ללא התאמה במקור	fe57bb0ae72cee872fcb747cfd03fe02959bd54b	100644	19478
+include/numkong/mesh/genoa.h	מימוש נוסף	ללא התאמה במקור	9e4017ad498fcf200be11394fe15744720c96e98	100644	30958
+include/numkong/mesh/haswell.h	מימוש נוסף	ללא התאמה במקור	0cd0c5cb3a65b4b95ea866d4c260edca6e44237f	100644	126372
+include/numkong/mesh/neon.h	מימוש נוסף	ללא התאמה במקור	7b5b0736f1a3a99b97e1d88a25a32ccb68a3250c	100644	123951
+include/numkong/mesh/neonbfdot.h	מימוש נוסף	ללא התאמה במקור	69043318702b9c4f4aa926f07524836141d7c68e	100644	40623
+include/numkong/mesh/neonfhm.h	מימוש נוסף	ללא התאמה במקור	a623b693b4904fa600e2c3b9054b0e040c20f604	100644	47689
+include/numkong/mesh/rvv.h	מימוש נוסף	ללא התאמה במקור	b220eea54e3355d3dac60dce555b99657fecb715	100644	74309
+include/numkong/mesh/serial.h	מימוש נוסף	ללא התאמה במקור	e37f6af7f7bb5626efb52b7a76a37092defc3701	100644	67272
+include/numkong/mesh/skylake.h	מימוש נוסף	ללא התאמה במקור	053694275bed77c9ceb8df93a5c289432b1b81a6	100644	121358
+include/numkong/mesh/v128relaxed.h	מימוש נוסף	ללא התאמה במקור	e09ab6648e492e7e96d9ad336cbf8baf16303d29	100644	75850
+include/numkong/numkong.h	מימוש נוסף	ללא התאמה במקור	16247911ee67925558c41f141ce43035e2c5e9d8	100644	3858
+include/numkong/numkong.hpp	אחר	ללא התאמה במקור	0ad0a1d34ee6487442ddc2f36983d82daf831be8	100644	2238
+include/numkong/probability.h	מימוש נוסף	ללא התאמה במקור	cee9e738ed7639d752a4e433bb3795c8bf2c3634	100644	15878
+include/numkong/probability.hpp	אחר	ללא התאמה במקור	d454095a9403f9df5f92d87c8efb8125db796945	100644	5566
+include/numkong/probability/README.md	תיעוד וראיות	נתיב משותף שהשתנה	405cc789dbcadc029e377e8517107523aa9cc3c6	100644	13858
+include/numkong/probability/haswell.h	מימוש נוסף	נתיב משותף שהשתנה	dd44d1fe3e17971dcaa78e3c55f70f5ebd617991	100644	12813
+include/numkong/probability/neon.h	מימוש נוסף	נתיב משותף שהשתנה	5145493a792bb2edfdc66d23d92b255a3b09f39a	100644	11065
+include/numkong/probability/rvv.h	מימוש נוסף	נתיב משותף שהשתנה	2bd05ede2fe4cd7ce490f549a0930c838a1a7517	100644	25871
+include/numkong/probability/serial.h	מימוש נוסף	נתיב משותף שהשתנה	7e82f55b598c3e8dbb7c752f26fc30c06abe2a36	100644	9926
+include/numkong/probability/skylake.h	מימוש נוסף	נתיב משותף שהשתנה	8ab026a105946089e1c23e53828b434c9e50796f	100644	15894
+include/numkong/random.h	מימוש נוסף	ללא התאמה במקור	87f172159c8d93dd94c1a839a240cf975244dc9f	100644	1148
+include/numkong/random.hpp	אחר	ללא התאמה במקור	8d9b9daa7e0192112bcd90967653b8fef503eee3	100644	15881
+include/numkong/reduce.h	מימוש נוסף	ללא התאמה במקור	9bc5b59dd26940de6a81f336aa5a3bce6aaad14d	100644	81798
+include/numkong/reduce.hpp	אחר	ללא התאמה במקור	993492d645ada5e436a7156f52d54ae9fe1884f9	100644	43781
+include/numkong/reduce/README.md	תיעוד וראיות	נתיב משותף שהשתנה	59a73de0ab4ab96fa3d455880ebffc684e2e69bf	100644	69182
+include/numkong/reduce/alder.h	מימוש נוסף	נתיב משותף שהשתנה	52e0a7bbe355ecb3e6bbb23ef9ece68789d8c7c2	100644	39864
+include/numkong/reduce/genoa.h	מימוש נוסף	נתיב משותף שהשתנה	990a4036f4dfcf5480e8d06f2194ec3e054799ba	100644	9493
+include/numkong/reduce/haswell.h	מימוש נוסף	נתיב משותף שהשתנה	5a6b74095b81e118c778a6e1bd20af2b19000144	100644	224884
+include/numkong/reduce/icelake.h	מימוש נוסף	נתיב משותף שהשתנה	45f45d64f5690d19344cd5fb52f169be86ff9321	100644	35370
+include/numkong/reduce/neon.h	מימוש נוסף	נתיב משותף שהשתנה	f68ed105b8737882c9fa0604cfd146716938df06	100644	248145
+include/numkong/reduce/neonbfdot.h	מימוש נוסף	נתיב משותף שהשתנה	72ff7c6fc861e099cf90f230bd1a3c1afeb64054	100644	6055
+include/numkong/reduce/neonfhm.h	מימוש נוסף	נתיב משותף שהשתנה	059339615a78dd94d2a07d2d52d9aa1ae38fe462	100644	13699
+include/numkong/reduce/neonsdot.h	מימוש נוסף	נתיב משותף שהשתנה	56abe908cf0fca308ea427a89f5bd1ff38551031	100644	18101
+include/numkong/reduce/rvv.h	מימוש נוסף	נתיב משותף שהשתנה	e101548fb0043a8f9f010d648a3668e739d81a3c	100644	217583
+include/numkong/reduce/serial.h	מימוש נוסף	נתיב משותף שהשתנה	425dbb7052f465078af44d67726285fdb1c77670	100644	36778
+include/numkong/reduce/sierra.h	מימוש נוסף	נתיב משותף שהשתנה	e66de33d939dbb1ef67166ed4e0c4f3d397008a8	100644	18786
+include/numkong/reduce/skylake.h	מימוש נוסף	נתיב משותף שהשתנה	a61c21f0a0510359b5e5092b41481914cdfae461	100644	229480
+include/numkong/reduce/sve.h	מימוש נוסף	נתיב משותף שהשתנה	7ac624acb8f6fe724337882e05fcc40720116aed	100644	2060
+include/numkong/reduce/v128relaxed.h	מימוש נוסף	נתיב משותף שהשתנה	04c82316e70ea39848d8c4f67d95e9abd1c86174	100644	133617
+include/numkong/scalar.h	מימוש נוסף	ללא התאמה במקור	67b099bef60b9e989b9d8750f4228791211b4ecd	100644	25077
+include/numkong/scalar/README.md	תיעוד וראיות	נתיב משותף שהשתנה	be3380d91a1c821c278a793a165ac2bf787d2851	100644	5249
+include/numkong/scalar/haswell.h	מימוש נוסף	נתיב משותף שהשתנה	0b03afbec70867614a36e84c2f3a25dff46b2ac2	100644	5335
+include/numkong/scalar/loongsonasx.h	מימוש נוסף	נתיב משותף שהשתנה	b07bd569c4af0f8e4afffe8d89518f6e7b81f375	100644	2347
+include/numkong/scalar/neon.h	מימוש נוסף	נתיב משותף שהשתנה	1ac69b1423ec5fab00fbac2e6b8b8efb39374558	100644	4632
+include/numkong/scalar/neonhalf.h	מימוש נוסף	נתיב משותף שהשתנה	43f945e537a5ea291686a1fcc39f10f988a8c771	100644	2332
+include/numkong/scalar/powervsx.h	מימוש נוסף	נתיב משותף שהשתנה	7d4be6498c6c0567391df8a7063227c07eef1dbd	100644	3019
+include/numkong/scalar/rvv.h	מימוש נוסף	נתיב משותף שהשתנה	f8650f32771117223470402132cfd26f31ce555c	100644	9903
+include/numkong/scalar/sapphire.h	מימוש נוסף	נתיב משותף שהשתנה	d21af4cc1f86ebe3515e3be852cff9f666a7d957	100644	2463
+include/numkong/scalar/serial.h	מימוש נוסף	נתיב משותף שהשתנה	47ca00decc02e88e3cf120ad0ec360a3903e6e9a	100644	14332
+include/numkong/scalar/v128relaxed.h	מימוש נוסף	נתיב משותף שהשתנה	b318c654376396537cc6a29a100385da520333ac	100644	1857
+include/numkong/set.h	מימוש נוסף	ללא התאמה במקור	292b7249b3a77d852bdcc2003700676e55921664	100644	20114
+include/numkong/set.hpp	אחר	ללא התאמה במקור	9bc0a5ce71e999b780a83cb5385b5d25cb64126c	100644	5198
+include/numkong/set/README.md	תיעוד וראיות	נתיב משותף שהשתנה	344da32cc86fb1eb4bf9d33d58ecca516afc8fb3	100644	15575
+include/numkong/set/haswell.h	מימוש נוסף	נתיב משותף שהשתנה	8fa6f0a9de22e08e1a76c8689ee0a219d8989415	100644	15690
+include/numkong/set/icelake.h	מימוש נוסף	נתיב משותף שהשתנה	f6cc5c2ac88892d0bffddf13ee780389899777da	100644	26697
+include/numkong/set/loongsonasx.h	מימוש נוסף	נתיב משותף שהשתנה	d1dc456a6f4e771f8a880d44f069360ea3b214fd	100644	8050
+include/numkong/set/neon.h	מימוש נוסף	נתיב משותף שהשתנה	0bcc0bd2b157e0b0fc90fc9952172565a905a3a3	100644	17149
+include/numkong/set/powervsx.h	מימוש נוסף	נתיב משותף שהשתנה	bf67749edaf265c432365cfa2b906176c5ad6894	100644	16771
+include/numkong/set/rvv.h	מימוש נוסף	נתיב משותף שהשתנה	9e2ebba443050488be41f1272dc5827af92e14f9	100644	9354
+include/numkong/set/rvvbb.h	מימוש נוסף	נתיב משותף שהשתנה	96b9e3e709b0cb83f3f47d66cfa00a28cb0dfd07	100644	4635
+include/numkong/set/serial.h	מימוש נוסף	נתיב משותף שהשתנה	0a1f67484a739e1cdbd8eb9a88fac94121822276	100644	7699
+include/numkong/set/sve.h	מימוש נוסף	נתיב משותף שהשתנה	ada96b106ad3a0b058c4199c78abe1ab4cdc88e5	100644	7503
+include/numkong/set/v128relaxed.h	מימוש נוסף	ללא התאמה במקור	029a709476417b7005f3f381a1e3d49e6b5b0614	100644	8965
+include/numkong/sets.h	מימוש נוסף	ללא התאמה במקור	6a9b952c3688e3550d4b38152487101b9da7d2e4	100644	22374
+include/numkong/sets/README.md	תיעוד וראיות	נתיב משותף שהשתנה	0112eefe33fb40a073dc69a94d7694770293e4a1	100644	12111
+include/numkong/sets/haswell.h	מימוש נוסף	נתיב משותף שהשתנה	506f27214b50816a2d7a940050a2f1def5ac9bf8	100644	2798
+include/numkong/sets/icelake.h	מימוש נוסף	נתיב משותף שהשתנה	d554c5cbd35397e07f5ae7cbdc4e826afd74d945	100644	3129
+include/numkong/sets/loongsonasx.h	מימוש נוסף	נתיב משותף שהשתנה	01212f12b9e799176aaebb0e8c25c7c638baef7b	100644	2629
+include/numkong/sets/neon.h	מימוש נוסף	נתיב משותף שהשתנה	95342e992212146c874019b3c4029432c145f042	100644	2597
+include/numkong/sets/powervsx.h	מימוש נוסף	נתיב משותף שהשתנה	81bfeea4685c1e4be32a2b4e052c8dccb3d6ca22	100644	2853
+include/numkong/sets/serial.h	מימוש נוסף	נתיב משותף שהשתנה	2c2d2f869a141024f4ed6dcfd279f496e4f9fede	100644	2239
+include/numkong/sets/smebi32.h	מימוש נוסף	נתיב משותף שהשתנה	41c2e171785ff1afd45d3febd1b630b1c2f0d3e7	100644	67461
+include/numkong/sets/v128relaxed.h	מימוש נוסף	ללא התאמה במקור	4798c4da701c64ba0942c10d5f7f5f2224498dbf	100644	2743
+include/numkong/sparse.h	מימוש נוסף	ללא התאמה במקור	35165de20b9b6d2c2fc0622c5cac96a5ccc46b8a	100644	17453
+include/numkong/sparse.hpp	אחר	ללא התאמה במקור	6d82a9dd17c7c538400fd01f3459e782dd3ceb29	100644	5190
+include/numkong/sparse/README.md	תיעוד וראיות	נתיב משותף שהשתנה	28e80119d96ffcec3d2e60d0b4099aef2ef033df	100644	15604
+include/numkong/sparse/icelake.h	מימוש נוסף	נתיב משותף שהשתנה	bb5b2ff9daefe29b046cf27920fa43972af57a49	100644	20893
+include/numkong/sparse/neon.h	מימוש נוסף	נתיב משותף שהשתנה	f92f48b273ff3241a49ed3d73b719a61d570c154	100644	11248
+include/numkong/sparse/serial.h	מימוש נוסף	נתיב משותף שהשתנה	a9986b2542fabc00570032e793379c2e45c20623	100644	11137
+include/numkong/sparse/sve2.h	מימוש נוסף	נתיב משותף שהשתנה	f3d6d2abbc67868cef4286b3cc9d5f1a9e43725c	100644	25642
+include/numkong/sparse/turin.h	מימוש נוסף	נתיב משותף שהשתנה	33cb7a9752266a3edddba9f4b1b8b07c9dba07f2	100644	14711
+include/numkong/spatial.h	מימוש נוסף	ללא התאמה במקור	f8a4e33a71792277c0fe7e29606df2a014b72ed9	100644	78946
+include/numkong/spatial.hpp	אחר	ללא התאמה במקור	c2214b2d5eecf28d247676186ddf8549185a2237	100644	10526
+include/numkong/spatial/README.md	תיעוד וראיות	נתיב משותף שהשתנה	b4fe94e98901a72e5ed6633cb7a5344dc703c489	100644	49780
+include/numkong/spatial/alder.h	מימוש נוסף	נתיב משותף שהשתנה	0b3f498b41b71879ca844916fba8a8a4341a830a	100644	34651
+include/numkong/spatial/diamond.h	מימוש נוסף	נתיב משותף שהשתנה	c1834fd1035bfd57ac0df3eb088dbc2ec62b70f6	100644	9758
+include/numkong/spatial/genoa.h	מימוש נוסף	נתיב משותף שהשתנה	72c645d23c02ff4042324fb517deef070b20d9ea	100644	6939
+include/numkong/spatial/haswell.h	מימוש נוסף	נתיב משותף שהשתנה	39425257c3e529da3681b19c64c35fc7c1437434	100644	51197
+include/numkong/spatial/icelake.h	מימוש נוסף	נתיב משותף שהשתנה	4417693ba667de27d4731cd70699a53ca3c51567	100644	58311
+include/numkong/spatial/loongsonasx.h	מימוש נוסף	נתיב משותף שהשתנה	bcee27b6a86f3d265d1c822d2ec2861debc3dfd5	100644	23365
+include/numkong/spatial/neon.h	מימוש נוסף	נתיב משותף שהשתנה	54eb23afeb47c88456159123f8037ab3e736fffe	100644	41107
+include/numkong/spatial/neonbfdot.h	מימוש נוסף	נתיב משותף שהשתנה	c99fd4a8f466b6e1a3c6a084cd31ebb239b38e34	100644	7232
+include/numkong/spatial/neonfp8.h	מימוש נוסף	נתיב משותף שהשתנה	23640f685fe73805ef8fd9e0902d6186ad105689	100644	11838
+include/numkong/spatial/neonsdot.h	מימוש נוסף	נתיב משותף שהשתנה	3d854e71b658e2bdc0a6d5d9aec54592b6ec9df4	100644	17947
+include/numkong/spatial/powervsx.h	מימוש נוסף	נתיב משותף שהשתנה	c1bd160527a1971e0234db8990498c3991b08deb	100644	35955
+include/numkong/spatial/rvv.h	מימוש נוסף	נתיב משותף שהשתנה	1860eeda969318122f26221a458e4708ebd6d8c6	100644	58758
+include/numkong/spatial/rvvbf16.h	מימוש נוסף	נתיב משותף שהשתנה	6cfe1fb19d46339da6e538d3640ec0986c76e0d0	100644	5879
+include/numkong/spatial/rvvhalf.h	מימוש נוסף	נתיב משותף שהשתנה	8de1558450108181a3535b25df5b9bb6c2afe100	100644	5411
+include/numkong/spatial/serial.h	מימוש נוסף	נתיב משותף שהשתנה	239bb70f238e96042d98245c820da191e3c37b14	100644	22755
+include/numkong/spatial/sierra.h	מימוש נוסף	נתיב משותף שהשתנה	41dcea68738244c5274363e3e17ead9bc6e20a46	100644	29376
+include/numkong/spatial/skylake.h	מימוש נוסף	נתיב משותף שהשתנה	1716d89dfc6b3cce7b3bf1fcd198999681b233c2	100644	32629
+include/numkong/spatial/sve.h	מימוש נוסף	נתיב משותף שהשתנה	71fc833d69bf043f99bf77e16543eabb5f4e35dc	100644	12600
+include/numkong/spatial/svebfdot.h	מימוש נוסף	נתיב משותף שהשתנה	04aa4957507d267f7d9e7fc4a068f3e9fa6dbfa3	100644	5601
+include/numkong/spatial/svehalf.h	מימוש נוסף	נתיב משותף שהשתנה	9183ae61e735f742c2afdaa85db77699da183d4c	100644	6164
+include/numkong/spatial/svesdot.h	מימוש נוסף	נתיב משותף שהשתנה	32ca140a1e483f06f837b610046206f87f27d740	100644	5765
+include/numkong/spatial/v128relaxed.h	מימוש נוסף	נתיב משותף שהשתנה	aaa8794df544347c2b978d95a1d037873990fd87	100644	47076
+include/numkong/spatials.h	מימוש נוסף	ללא התאמה במקור	189786c3b1ef32d03b9bf5fc0b48e9516c3b0579	100644	248320
+include/numkong/spatials.hpp	אחר	ללא התאמה במקור	af7d829ff48f53a0ed6f6afe034a3268f3ce98f9	100644	31173
+include/numkong/spatials/README.md	תיעוד וראיות	נתיב משותף שהשתנה	0a16f778df417d71350bb21d825ffe233537108e	100644	72555
+include/numkong/spatials/alder.h	מימוש נוסף	נתיב משותף שהשתנה	b89e6ce048f9893bb86d0cc9c75fb6faa256fa4c	100644	6157
+include/numkong/spatials/diamond.h	מימוש נוסף	נתיב משותף שהשתנה	9d2d272e1ca918982361219d35283fb3e90771e1	100644	4910
+include/numkong/spatials/genoa.h	מימוש נוסף	נתיב משותף שהשתנה	b350c84f2b2e549477c6387feae2a78cebcccece	100644	6623
+include/numkong/spatials/graniteamx.h	מימוש נוסף	נתיב משותף שהשתנה	5907696f98c2e33dfe797ff52fb0ed7059bd2a9a	100644	18149
+include/numkong/spatials/haswell.h	מימוש נוסף	נתיב משותף שהשתנה	95c7cfeaa8c6171e647a1d2535d86e55877f7ce5	100644	18872
+include/numkong/spatials/icelake.h	מימוש נוסף	נתיב משותף שהשתנה	aff28ea38adfe5dbd2f8e66709166d7e03c9a1fc	100644	8415
+include/numkong/spatials/loongsonasx.h	מימוש נוסף	נתיב משותף שהשתנה	23b94efb2c21d6cfa159dec2c277d7836b294ee5	100644	12414
+include/numkong/spatials/neon.h	מימוש נוסף	נתיב משותף שהשתנה	e59d674dba313dbb31a7ce43e991af3cbaa8a4fa	100644	7672
+include/numkong/spatials/neonbfdot.h	מימוש נוסף	נתיב משותף שהשתנה	2803f5b12f4e7664fa5f7c1316f476a8f65f30de	100644	2748
+include/numkong/spatials/neonfhm.h	מימוש נוסף	נתיב משותף שהשתנה	6a6a22819eb3006764ef4d980fc66b18708883cd	100644	6117
+include/numkong/spatials/neonfp8.h	מימוש נוסף	נתיב משותף שהשתנה	6ac8dd92305c5b8648ee74b31c11c153b346ad5e	100644	7675
+include/numkong/spatials/neonsdot.h	מימוש נוסף	נתיב משותף שהשתנה	777cfefe3477a0f97223d97ae42070001dd540e9	100644	11302
+include/numkong/spatials/powervsx.h	מימוש נוסף	נתיב משותף שהשתנה	e1f481d48954606549a0888c5415d2e55b3d2c3e	100644	12018
+include/numkong/spatials/rvv.h	מימוש נוסף	נתיב משותף שהשתנה	cdbe43de78496ba9495c87df7ff988236f47a2a4	100644	135586
+include/numkong/spatials/sapphireamx.h	מימוש נוסף	נתיב משותף שהשתנה	1e7dd0e34762fb312f1449ef4a18589ae4af0b85	100644	72081
+include/numkong/spatials/serial.h	מימוש נוסף	נתיב משותף שהשתנה	08afd8743449903c23db27d5ebf6f02b26943c71	100644	22601
+include/numkong/spatials/sierra.h	מימוש נוסף	נתיב משותף שהשתנה	4cb6d05344fc55cdfd26ba0bd552e5804fa80fc8	100644	6364
+include/numkong/spatials/skylake.h	מימוש נוסף	נתיב משותף שהשתנה	f83a1c1ae28d3e0a3129be205624f4a8ee2bf6aa	100644	15424
+include/numkong/spatials/sme.h	מימוש נוסף	נתיב משותף שהשתנה	25c77c529dab802e31306090867fa1e96267065a	100644	122795
+include/numkong/spatials/smef64.h	מימוש נוסף	נתיב משותף שהשתנה	66e885e6f13625c5c57c9bec827940939878c9e3	100644	27037
+include/numkong/spatials/v128relaxed.h	מימוש נוסף	נתיב משותף שהשתנה	e7410752c8dde752fc79ddea4a9bf83ac2dde4ec	100644	20469
+include/numkong/tensor.hpp	אחר	נתיב משותף שהשתנה	7510d6bb686b984dfa2aef6508b8482272261229	100644	97106
+include/numkong/trigonometry.h	מימוש נוסף	ללא התאמה במקור	0f48f46cd7a87a3db069ff5208c91116e85d6231	100644	19657
+include/numkong/trigonometry.hpp	אחר	ללא התאמה במקור	774524b67a9a360db8b2c21eb0a6d8a6290b0f79	100644	7385
+include/numkong/trigonometry/README.md	תיעוד וראיות	נתיב משותף שהשתנה	92e79b6c079f9ee0066ee5496bf02fc0a267f362	100644	15606
+include/numkong/trigonometry/haswell.h	מימוש נוסף	נתיב משותף שהשתנה	e962985df1ff2e78839c858d052da88294cb63e9	100644	38983
+include/numkong/trigonometry/neon.h	מימוש נוסף	נתיב משותף שהשתנה	377b6aac96644b36905135434e01f2cdf8944584	100644	36139
+include/numkong/trigonometry/rvv.h	מימוש נוסף	נתיב משותף שהשתנה	6102c1b7e51f4adf1866ae5f4fb8fe20b5766ba1	100644	42158
+include/numkong/trigonometry/serial.h	מימוש נוסף	נתיב משותף שהשתנה	1308da35d7c097eac08fe1dbc952df2f650dd154	100644	32557
+include/numkong/trigonometry/skylake.h	מימוש נוסף	נתיב משותף שהשתנה	e0bd7ef5a08531fd8dc51d5d1f079fe8394d89cb	100644	42771
+include/numkong/trigonometry/v128relaxed.h	מימוש נוסף	נתיב משותף שהשתנה	c78a942fe748f2a075ca2336fc6d943f1404b8ac	100644	40979
+include/numkong/types.h	מודלים וחוזים	ללא התאמה במקור	a53c479bbe2e4dd74d9544fc7e2a0e85952c475e	100644	67347
+include/numkong/types.hpp	אחר	נתיב משותף שהשתנה	8a4ddbff91a573724db25baff16e1bb6b0245110	100644	310917
+include/numkong/vector.hpp	אחר	נתיב משותף שהשתנה	e2aa1a1fc01a53e915ad2099c29901f328091ecf	100644	35274
+javascript/@numkong-darwin-arm64/package.json	בנייה וכלים	נתיב משותף שהשתנה	5e622c184db7bd62fff870776fc8870944fd1b53	100644	513
+javascript/@numkong-darwin-x64/package.json	בנייה וכלים	נתיב משותף שהשתנה	740dc6a0fd4b9ea2f7b4e038a02045196e997974	100644	507
+javascript/@numkong-linux-arm64/package.json	בנייה וכלים	נתיב משותף שהשתנה	bf23f3d25ea6111bcac39f4dddb9d3b7f292eb64	100644	491
+javascript/@numkong-linux-x64/package.json	בנייה וכלים	נתיב משותף שהשתנה	1f9b766501451197afebdfdf2a0d4f39bcd00b4c	100644	485
+javascript/@numkong-win32-arm64/package.json	בנייה וכלים	נתיב משותף שהשתנה	daf1b7d6527fce457e4dad04a082e98b4146b395	100644	493
+javascript/@numkong-win32-x64/package.json	בנייה וכלים	נתיב משותף שהשתנה	3996c8613b3b6fe191c5ccd9655a09b7db7ebdd9	100644	487
+javascript/README.md	תיעוד וראיות	נתיב משותף שהשתנה	3a071cbec804977f7c24ce2bc194c70fd0655ff4	100644	9909
+javascript/dist-package-cjs.json	אחר	נתיב משותף שהשתנה	6a0d2ef2aa8b29a2a926d640e12d78c707e54823	100644	26
+javascript/dist-package-esm.json	אחר	נתיב משותף שהשתנה	96ae6e57eb3980436bae7749ddbdca84b4978cc2	100644	24
+javascript/node-gyp-build.d.ts	מימוש נוסף	נתיב משותף שהשתנה	7f6075a2275c3b3985cf1404bce8fde42c18a021	100644	94
+javascript/numkong-browser.ts	מימוש נוסף	נתיב משותף שהשתנה	51add8737c124c11e4d1cf2befa3420f3d6a7557	100644	1598
+javascript/numkong-wasm.ts	מימוש נוסף	נתיב משותף שהשתנה	c0e84f7ed2ed4a8003bea8628a6195498281a2ac	100644	28226
+javascript/numkong.c	מימוש נוסף	נתיב משותף שהשתנה	3e571b549a506e39359b02c993981039835f6ffc	100644	31202
+javascript/numkong.ts	מימוש נוסף	נתיב משותף שהשתנה	b4816c29f993a22b842edab8dc1d43e5e7e378e2	100644	27240
+javascript/tsconfig-base.json	אחר	נתיב משותף שהשתנה	f14fba1e2c6175332dcee3c644dbd021aeaf5ccd	100644	945
+javascript/tsconfig-cjs.json	אחר	נתיב משותף שהשתנה	27ae438c79d2c4e323a5d9e0acb3fea220bb71a4	100644	253
+javascript/tsconfig-esm.json	אחר	נתיב משותף שהשתנה	bbc34db5c1c117674bec0a33e3098ccd17215577	100644	158
+javascript/types.ts	מודלים וחוזים	נתיב משותף שהשתנה	2ff7adb42b678b50f3cf349dd29659a7c6e9f6b8	100644	25826
+numkong.gypi	אחר	ללא התאמה במקור	740fab36ec592f2432a2b43816506a78b0bda7b7	100644	3929
+package.json	בנייה וכלים	נתיב משותף שהשתנה	ae60f9eca716f0b92b6a72f5b755e79712b9e96e	100644	3585
+probes/arm_neon.c	מימוש נוסף	ללא התאמה במקור	044bde10fbd931b0c31ec20f477e4b8aeb820345	100644	258
+probes/arm_neon_bfdot.c	מימוש נוסף	ללא התאמה במקור	56a360cb9ba32410667e6146d844ec0aeea4eae9	100644	308
+probes/arm_neon_fhm.c	מימוש נוסף	ללא התאמה במקור	6b1be4c46a3c7740993ed50b8359195f384465fb	100644	310
+probes/arm_neon_half.c	מימוש נוסף	ללא התאמה במקור	5fa8355b10d39452978f7843f330517dd118668a	100644	265
+probes/arm_neon_sdot.c	מימוש נוסף	ללא התאמה במקור	e534f1a7338c7f6e007afe6b7b3b091edc13841c	100644	273
+probes/arm_neonfp8.c	מימוש נוסף	ללא התאמה במקור	4d5f1bb45af32ea183ec645ecc91e717585ee49f	100644	327
+probes/arm_sme.c	מימוש נוסף	ללא התאמה במקור	13de430ffadcffc3eb37fc151de50a8b1c0994ab	100644	444
+probes/arm_sme2.c	מימוש נוסף	ללא התאמה במקור	146c8de8bc5c0db5a33cbd503f06ded7ed61ad39	100644	420
+probes/arm_sme2p1.c	מימוש נוסף	ללא התאמה במקור	f961aeb54c3366fb0577dcfce2c50f75e85cbdc8	100644	426
+probes/arm_sme_bf16.c	מימוש נוסף	ללא התאמה במקור	eb99e9ffb2ca0b0d1a0c52d26b1b28ea7d71e413	100644	457
+probes/arm_sme_bi32.c	מימוש נוסף	ללא התאמה במקור	904f33b5fd0134c3c5e414e5eccf610bcd21f88e	100644	466
+probes/arm_sme_f64.c	מימוש נוסף	ללא התאמה במקור	a43904e1953595e20fae28091ebe79cfb3c42e00	100644	443
+probes/arm_sme_fa64.c	מימוש נוסף	ללא התאמה במקור	99181dde4d3b329b3fe0631612ceb6f21067e883	100644	432
+probes/arm_sme_half.c	מימוש נוסף	ללא התאמה במקור	4fda47d021d1bb58007088b1486955f78da01bee	100644	461
+probes/arm_sme_lut2.c	מימוש נוסף	ללא התאמה במקור	4360c3e511ebef271a1203170782bb445756a465	100644	514
+probes/arm_sve.c	מימוש נוסף	ללא התאמה במקור	32adb9def076dc408e780f5dca7a18b55c5839c0	100644	477
+probes/arm_sve2.c	מימוש נוסף	ללא התאמה במקור	da1b75a78b7573dd40a382f94f48915360911410	100644	532
+probes/arm_sve2p1.c	מימוש נוסף	ללא התאמה במקור	7c8b3c9eb68e30806a22b6ff22a69dead2c2cecf	100644	459
+probes/arm_sve_bfdot.c	מימוש נוסף	ללא התאמה במקור	12d09b759cace8f46f6217bb7ae7750bc76496e4	100644	566
+probes/arm_sve_half.c	מימוש נוסף	ללא התאמה במקור	25d18ea3ae755305646b798720cf6250e53220bd	100644	486
+probes/arm_sve_sdot.c	מימוש נוסף	ללא התאמה במקור	bb72f77b3f53e74cf2abe2e837c7cbc4d1608e18	100644	577
+probes/loongarch_lasx.c	מימוש נוסף	ללא התאמה במקור	172cfddefc3c9d2e4638e5d5801bc73ce1d0be8c	100644	353
+probes/power_vsx.c	מימוש נוסף	ללא התאמה במקור	25f9f84e44f8defa55672910a1f9d4a62d88acb1	100644	367
+probes/probe.js	מימוש נוסף	ללא התאמה במקור	ce48e6f546bd66373a7ec757faeb45900513a597	100644	6412
+probes/riscv_rvv.c	מימוש נוסף	ללא התאמה במקור	0f387686e01a4d8cd41f86f5170e5c30fbb72c4f	100644	556
+probes/riscv_rvv_bb.c	מימוש נוסף	ללא התאמה במקור	bd73eaa161b3d20f7c3e7bd9055519fe867f5ab3	100644	627
+probes/riscv_rvv_bf16.c	מימוש נוסף	ללא התאמה במקור	34aa89037861bf860315ab3f0a7482d7353b3322	100644	771
+probes/riscv_rvv_half.c	מימוש נוסף	ללא התאמה במקור	8bec0188e4976c698be230b8de3d0083f0e3ebe1	100644	597
+probes/wasm_v128relaxed.c	מימוש נוסף	ללא התאמה במקור	3dacf30935e2ba2ce7a24f5a18dd371e5820ea6e	100644	363
+probes/x86_alder.c	מימוש נוסף	ללא התאמה במקור	694006c9b55f3d143c3f494521c81357ba5b1332	100644	497
+probes/x86_diamond.c	מימוש נוסף	ללא התאמה במקור	0f154864831c02abc6cc320b472ac90d7a170454	100644	485
+probes/x86_genoa.c	מימוש נוסף	ללא התאמה במקור	a18d06f65a49c33c1a97a06258377083a71417d3	100644	573
+probes/x86_graniteamx.c	מימוש נוסף	ללא התאמה במקור	12fe20ca0d7c66da7af8dd8012bd93a419493cb9	100644	407
+probes/x86_haswell.c	מימוש נוסף	ללא התאמה במקור	19f18753cfdb4aee8c8d8ca94e84892df3fc49c1	100644	314
+probes/x86_icelake.c	מימוש נוסף	ללא התאמה במקור	3181421f3cacc9a4768b356749eea1dbf3d8395f	100644	520
+probes/x86_sapphire.c	מימוש נוסף	ללא התאמה במקור	a256c81d8dda2b653aa3a14953bfbb8ba2d22b87	100644	534
+probes/x86_sapphireamx.c	מימוש נוסף	ללא התאמה במקור	5acbb724fd27aca043b0389d2cd5ce6a6386b9c3	100644	381
+probes/x86_sierra.c	מימוש נוסף	ללא התאמה במקור	4016487ca583ce3f10059037d1243990738b09b9	100644	495
+probes/x86_skylake.c	מימוש נוסף	ללא התאמה במקור	ab0183244efbca25742a849bb50943efa644cbcd	100644	394
+probes/x86_turin.c	מימוש נוסף	ללא התאמה במקור	8f935eb50e7d3e56851bf443cc860c7063f1e1c8	100644	447
+pyproject.toml	בנייה וכלים	נתיב משותף שהשתנה	7a589b0cf31369de4bbe900297cee111a264cb02	100644	10356
+python/README.md	תיעוד וראיות	נתיב משותף שהשתנה	9b9ac3705294ee084f94be014666a499b1c47d98	100644	32037
+python/__init__.py	מימוש נוסף	תוכן מקור בנתיב אחר	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+python/distance.c	מימוש נוסף	נתיב משותף שהשתנה	c87d755322f711af3b277aa0ba255a845225d41e	100644	78682
+python/distance.h	מימוש נוסף	נתיב משותף שהשתנה	41897ef191ceb13b6e0c899f6772a890b3bec3f9	100644	3497
+python/dlpack_abi.h	מימוש נוסף	נתיב משותף שהשתנה	7d003a04529ba1521c303d5fa99e7c3ffc3142dd	100644	5204
+python/dlpack_interop.c	מימוש נוסף	נתיב משותף שהשתנה	cc536c177eec00a6e8a2b206d1b721325cc6730f	100644	34353
+python/dlpack_interop.h	מימוש נוסף	נתיב משותף שהשתנה	5793867dc83d125697870b71815992d8bc67a219	100644	2663
+python/each.c	מימוש נוסף	נתיב משותף שהשתנה	e9a11502b7fb3a5c7fc9dacb83c3df9d416c8fb3	100644	64706
+python/each.h	מימוש נוסף	נתיב משותף שהשתנה	31c4309e3596867b7d47ab61b7d02a0aa16508c0	100644	1882
+python/matrix.c	מימוש נוסף	נתיב משותף שהשתנה	de7f8f0482bcf4e1cb395b2834edb2738a6c4cc0	100644	55295
+python/matrix.h	מימוש נוסף	נתיב משותף שהשתנה	0a781f38755f85d22e261ff2c32d43cd800634d4	100644	4026
+python/maxsim.c	מימוש נוסף	נתיב משותף שהשתנה	408ad3617bf782ad0e19dfa7c068090cfd4d8e5c	100644	25097
+python/maxsim.h	מימוש נוסף	נתיב משותף שהשתנה	38d783e517ae0fd15621859d90bd9b5d3ffb6272	100644	1167
+python/mesh.c	מימוש נוסף	ללא התאמה במקור	5c06ea6dd9aecc7714b431bc73c678f365058794	100644	17934
+python/mesh.h	מימוש נוסף	ללא התאמה במקור	e1e2b4d4ab6e31d34817e0df531a4a62f49099cf	100644	980
+python/numkong.c	מימוש נוסף	נתיב משותף שהשתנה	894c8106362546602f614496395d1f7f8e6754bd	100644	56806
+python/numkong.h	מימוש נוסף	נתיב משותף שהשתנה	b36664bb2e53f082f7f32be4915328b6c00fdd68	100644	10050
+python/numkong/__init__.py	מימוש נוסף	נתיב משותף שהשתנה	f4c6f67952c9114f84eb4f0fb466b43dc0201a21	100644	129
+python/numkong/__init__.pyi	אחר	נתיב משותף שהשתנה	8f9e9f57450f581c36b3ca09baa65018c5ed119f	100644	35153
+python/numkong/py.typed	אחר	זהה למקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+python/numpy_interop.c	מימוש נוסף	נתיב משותף שהשתנה	92165b4d6ab08c40c06055b14694e4346f4bb648	100644	24353
+python/numpy_interop.h	מימוש נוסף	נתיב משותף שהשתנה	8870c21bf9746322c3851b3091a9764b3cb3667a	100644	1414
+python/tensor.c	מימוש נוסף	נתיב משותף שהשתנה	85c3f9626460f211e5edd51d505c514e982b552f	100644	164368
+python/tensor.h	מימוש נוסף	נתיב משותף שהשתנה	6fedb7f3bfa5970ecdb5bdffd5d7b5f92d2f29bc	100644	11718
+python/types.c	מודלים וחוזים	נתיב משותף שהשתנה	a5bfc140577efef3c783d2ebba01bb691664e530	100644	59241
+python/types.h	מודלים וחוזים	נתיב משותף שהשתנה	ee04b4e980c31c7ad0f5bc0a9408b38036caf78a	100644	2197
+rust/README.md	תיעוד וראיות	נתיב משותף שהשתנה	18bc84d990120ec803918c5e0da632722f47b557	100644	26371
+rust/capabilities.rs	מימוש נוסף	נתיב משותף שהשתנה	4dea651d526f75eaf2a0e822a2f391bcb7c2da55	100644	4153
+rust/cast.rs	מימוש נוסף	נתיב משותף שהשתנה	37f20ce2853f87da4caf3258dd1e8c94106d7b8b	100644	10670
+rust/curved.rs	מימוש נוסף	נתיב משותף שהשתנה	c2f248a147bf60d0f07ad6c4b1c32d1e49c62dfd	100644	13315
+rust/each.rs	מימוש נוסף	נתיב משותף שהשתנה	b65f073c3138b516fd2616181754a6e4d5d3e372	100644	88376
+rust/geospatial.rs	מימוש נוסף	נתיב משותף שהשתנה	fdae171523c3f7a11df4955aa371b5fa17c92e3e	100644	10064
+rust/matrix.rs	מימוש נוסף	ללא התאמה במקור	58eba0dc1c909462e913309fee37e9e58ce44f7a	100644	185141
+rust/maxsim.rs	מימוש נוסף	נתיב משותף שהשתנה	e2b206c1b6c2361ddadeb73c3cc01c144db03ac3	100644	16504
+rust/mesh.rs	מימוש נוסף	ללא התאמה במקור	5517ce6d4857c6fa1152f2da8a89e13021982d53	100644	26092
+rust/numkong.rs	מימוש נוסף	נתיב משותף שהשתנה	d2723b7981ecc77b794ae12a23d8dc2cd87c3306	100644	15252
+rust/probability.rs	מימוש נוסף	נתיב משותף שהשתנה	c894af81249e6d4604e78ef0aa7571672094679b	100644	8812
+rust/reduce.rs	מימוש נוסף	נתיב משותף שהשתנה	28e05dfcec4857a8f08296ac4ddb803fd3057e46	100644	49817
+rust/set.rs	מימוש נוסף	נתיב משותף שהשתנה	4fab1f4ff0ba0dd69bd7b23710bb9f9dba71333b	100644	5528
+rust/sparse.rs	מימוש נוסף	נתיב משותף שהשתנה	386024ee91fe3370b982919d0d4f7b0dd7032631	100644	16746
+rust/spatial.rs	מימוש נוסף	נתיב משותף שהשתנה	672c88d11a090a66410744c144a11348da5c8eaa	100644	56293
+rust/tensor.rs	מימוש נוסף	נתיב משותף שהשתנה	8a8446c355c5972e77bfb61989f9a11204e30b8f	100644	237930
+rust/types.rs	מודלים וחוזים	נתיב משותף שהשתנה	e01229c699e8a66c2595e20e6b6b4700a1a312ba	100644	89525
+rust/vector.rs	מימוש נוסף	נתיב משותף שהשתנה	d65d4fb4986c09502fccd596890cf085690a0bea	100644	75353
+rustfmt.toml	בנייה וכלים	נתיב משותף שהשתנה	a9b63f3b079bb48a6f469a9eca5780e5623c5eb7	100644	47
+scripts/validate-project-board.sh	בנייה וכלים	ללא התאמה במקור	830231a8479d23b1b6cc86c17317d73b11289f81	100755	500
+setup.py	מימוש נוסף	ללא התאמה במקור	8430ad17dd79172e70265192774b59d39712c222	100644	20698
+swift/Matrix.swift	מימוש נוסף	נתיב משותף שהשתנה	7551a6e8fd601ce7b2856f1c75b987e720e9a5a3	100644	54313
+swift/MaxSim.swift	מימוש נוסף	נתיב משותף שהשתנה	e808d175f444d57e3a88a3b5756d7a7558902ef5	100644	5878
+swift/NumKong.swift	מימוש נוסף	נתיב משותף שהשתנה	77c1d96a00f718ee4b4d36ab2cf0762b30f4ee12	100644	9436
+swift/Numerics.swift	מימוש נוסף	נתיב משותף שהשתנה	c644ad0bed20b6fef763e4834632f5293eadae85	100644	8925
+swift/README.md	תיעוד וראיות	נתיב משותף שהשתנה	da7ac726a357aee76f644800fd93765dba705a9b	100644	18730
+swift/Scalar.swift	מימוש נוסף	נתיב משותף שהשתנה	26182ab8d67d910d5f69560b57a1505202b97fea	100644	25166
+swift/Tensor.swift	מימוש נוסף	נתיב משותף שהשתנה	24e33f382d350f5884c56529f7767f1928fce2e0	100644	8833
+test/README.md	תיעוד וראיות	נתיב משותף שהשתנה	07559379551507b497d95d4df7b6d03fab84c8fc	100644	14117
+test/playwright.config.ts	בדיקות	נתיב משותף שהשתנה	27cafb6d2ee2746bb25c5ef5799609c83ca159b9	100644	493
+test/swift/Test.swift	בדיקות	נתיב משותף שהשתנה	3382a4ac1a74f7a777a57657c428e3ab00a0994e	100644	19736
+test/test-browser-bundle-runner.mjs	בדיקות	ללא התאמה במקור	c14f78d85e521fd90098b72b4ef6669f7edc2240	100644	1283
+test/test-browser-bundle.html	בדיקות	ללא התאמה במקור	a269f901227e9a348a91f829267c1ef660a77430	100644	5343
+test/test-browser-runner.mjs	בדיקות	ללא התאמה במקור	b49eeee2e94890dbc215e359432aabc4e643a1a9	100644	1454
+test/test-browser.html	בדיקות	ללא התאמה במקור	7de846c93e30be0b949f8ddc70eff5b1fdd02d50	100644	9051
+test/test-dtypes.mjs	בדיקות	ללא התאמה במקור	e964625868f9ee4490c688774974a750e36ce01c	100644	15379
+test/test-wasi.mjs	בדיקות	ללא התאמה במקור	d6d7e5e807bdb6d821217f5b09cbddc26c744263	100644	978
+test/test-wasm.mjs	בדיקות	ללא התאמה במקור	828711d9d80f218bca25cd729d4d17a0ed9b223e	100644	9447
+test/test.cpp	בדיקות	ללא התאמה במקור	165f485cf191fb9f246dc4df645c5a9aefbe86e0	100644	21866
+test/test.cu	בדיקות	ללא התאמה במקור	9553666e94d96f04c40d5dbbd1468cdee3d0fd3b	100644	43636
+test/test.hpp	בדיקות	ללא התאמה במקור	cbbf0dc77ab227de377b2c9adac400bbb63cc514	100644	24818
+test/test.mjs	בדיקות	ללא התאמה במקור	504ac346d1dd25ac6acbb21dd673828f70f82a85	100644	14782
+test/test_base.py	בדיקות	ללא התאמה במקור	4491f809ba278a48f6154337d26a69333a62299b	100644	37693
+test/test_cast.cpp	בדיקות	ללא התאמה במקור	9dc88518220d45748693bc433a7d2a0e0e559b34	100644	15559
+test/test_cross.hpp	בדיקות	ללא התאמה במקור	947df5b4b248887619235a7fd7dd83008fae7d73	100644	25130
+test/test_cross.py	בדיקות	ללא התאמה במקור	b574a1213de7ffeef788c140bdb0704bf1953fc9	100644	19443
+test/test_cross_amx.cpp	בדיקות	ללא התאמה במקור	7e6aa0e30c7835ae2f44c674fb6dd0b52f804dbf	100644	4380
+test/test_cross_arm.cpp	בדיקות	ללא התאמה במקור	641e3ccb83f945911abd33d0b9ef3195d09b6e16	100644	16367
+test/test_cross_blas.cpp	בדיקות	ללא התאמה במקור	50ba0ae2d11db9739eb6afabbf6c188ed337b8d6	100644	18070
+test/test_cross_loongarch.cpp	בדיקות	ללא התאמה במקור	37ddcfc36269be37ea69c63bbbbe4ed2adc1db23	100644	6805
+test/test_cross_power.cpp	בדיקות	ללא התאמה במקור	caa2314d543e0051fe2c03cfbaa0eda40562f845	100644	5211
+test/test_cross_rvv.cpp	בדיקות	ללא התאמה במקור	c5a85c8abff5bc4cae62e7f663da350f47bdca6c	100644	8131
+test/test_cross_serial.cpp	בדיקות	ללא התאמה במקור	7de2ac9155a3dbe96b187e4da0bda1ed8b27f6be	100644	20360
+test/test_cross_sme.cpp	בדיקות	ללא התאמה במקור	d998222dd11be895528a2b9bbab6548f5b808476	100644	10757
+test/test_cross_wasm.cpp	בדיקות	ללא התאמה במקור	e55c0c63516c9505e3a4651972af924b50b8c35a	100644	11202
+test/test_cross_x86.cpp	בדיקות	ללא התאמה במקור	c16c941df46874ed6948e123db5e7649786ebf10	100644	35027
+test/test_curved.cpp	בדיקות	ללא התאמה במקור	fa3215c5d013c7085b5e9ca14bd6640fd400ad18	100644	9062
+test/test_curved.py	בדיקות	ללא התאמה במקור	b78583f8557a2c06445528f4f30735a1a22e2882	100644	7478
+test/test_dlpack.py	בדיקות	ללא התאמה במקור	f80daf87cbbf1b8b6cfebd69e95cf71498bcf1ad	100644	20956
+test/test_dot.cpp	בדיקות	ללא התאמה במקור	ad98ce3e317135672b68336d4d01039f734754a2	100644	18609
+test/test_dot.py	בדיקות	ללא התאמה במקור	78e441c3105079f46f81653fda8ff9cd46fa6ae9	100644	11655
+test/test_each.cpp	בדיקות	ללא התאמה במקור	dcd8eb0d6394d8930dcd78ae4e6f7d80dc5bbb11	100644	27407
+test/test_each.py	בדיקות	ללא התאמה במקור	6aea2efd28dd38011b690de52dcedd7454582c2e	100644	33786
+test/test_geospatial.cpp	בדיקות	ללא התאמה במקור	52662f07d1630a10f9c6499bbcfc7cf5efab62d4	100644	8520
+test/test_geospatial.py	בדיקות	ללא התאמה במקור	5de045fa969edcb108eef9a7ce1325ae53fac128	100644	9769
+test/test_maxsim.cpp	בדיקות	ללא התאמה במקור	6b4defdd1267e7f93d982cf1cc3dc679bf4d1992	100644	8127
+test/test_maxsim.py	בדיקות	ללא התאמה במקור	01b97d5b0cd898e33fc829e0c85e5e47e390534e	100644	8006
+test/test_mesh.cpp	בדיקות	ללא התאמה במקור	d8fd61afaf3c6e71a2d6d98a4823ee4422a91e0c	100644	10607
+test/test_mesh.py	בדיקות	ללא התאמה במקור	cd679304c8301e955dc3dc21867679ac23289739	100644	17757
+test/test_probability.cpp	בדיקות	ללא התאמה במקור	661e45491fa5ea8fbb084b0e5d311d8ad0cdf7b4	100644	5955
+test/test_probability.py	בדיקות	ללא התאמה במקור	982c841b78b2d38bd4fa10f96c7ac67737b2a336	100644	6738
+test/test_reduce.cpp	בדיקות	ללא התאמה במקור	45537ca896d8f625425432ee400af5bc93d86caa	100644	30806
+test/test_reduce.py	בדיקות	ללא התאמה במקור	1333941b7d622e602a05d36cbe1d5f05ce768956	100644	30649
+test/test_set.cpp	בדיקות	ללא התאמה במקור	106504383289027a5eee1abe31823a8d06bcc3cb	100644	6883
+test/test_set.py	בדיקות	ללא התאמה במקור	09881d7d7bb889cb7eab4026bdf51054be86a29a	100644	4211
+test/test_similarities.py	בדיקות	ללא התאמה במקור	e1e5f713e43e19a4e94496202b473c98e2abbb53	100644	26190
+test/test_sparse.cpp	בדיקות	ללא התאמה במקור	6c89bf55515dfc25b572c4034b501c8675c7080c	100644	6959
+test/test_sparse.py	בדיקות	ללא התאמה במקור	cdb804b792d0f80198ba0ee28afebb53ab885d8b	100644	4471
+test/test_spatial.cpp	בדיקות	ללא התאמה במקור	f8a8e0c8a2947a301b933e13a23eff0f8c03e1fa	100644	34898
+test/test_spatial.py	בדיקות	ללא התאמה במקור	8e8f43a721d5dc7bba0b48eaf09d24032fc5c863	100644	9995
+test/test_tensor.cpp	בדיקות	ללא התאמה במקור	4ec61edb3f31f7103711544e2267e77614e4157e	100644	46094
+test/test_tensor.py	בדיקות	ללא התאמה במקור	e0b6ec0b85eb865ee43245d534d1a204087383a2	100644	55915
+test/test_trigonometry.cpp	בדיקות	ללא התאמה במקור	82a1e29f2816a0053dd48a5a3f8da7ab104efd9d	100644	8010
+test/test_trigonometry.py	בדיקות	ללא התאמה במקור	448ee74cc0f151f1846bc39b1d30e1bf5a74a5e0	100644	6663

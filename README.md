@@ -581,3 +581,6 @@ If NumKong helps your research or product, please cite it:
 ## License
 
 Feel free to use the project under Apache 2.0 or the Three-clause BSD license at your preference.
+
+
+[מפת הקוד · Project code atlas](CODE_ATLAS.md)
